@@ -47,3 +47,9 @@ A walkthrough can expose contradictions and missing cases. To find out whether p
 - [Mechanic walkthrough and hypothesis test card](locales/en/game-design/references/design-review-tools.md)
 - [Game design documentation guide](locales/en/game-design/references/gdd-documentation.md)
 - [Translation policy](AGENTS.md)
+
+## License
+
+Skill author: [Serge Himmelreich (@katamary)](https://github.com/katamary). The skill instructions, references, templates, and original text of the teaching examples in both languages are licensed under [CC BY 4.0](LICENSE). You can copy, adapt, and redistribute them, including commercially, as long as you credit the author, link to the license, and indicate any changes.
+
+The license for the Don Duality teaching example covers the text of the example, not the game itself, its logo, or other game materials. It does not grant any third-party rights.
