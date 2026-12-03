@@ -47,6 +47,7 @@ A walkthrough can expose contradictions and missing cases. To find out whether p
 - [Mechanic walkthrough and hypothesis test card](locales/en/game-design/references/design-review-tools.md)
 - [Game design documentation guide](locales/en/game-design/references/gdd-documentation.md)
 - [Translation policy](AGENTS.md)
+- [Document versions and change history](locales/en/game-design/references/document-history.md)
 
 ## License
 

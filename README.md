@@ -47,6 +47,7 @@ $game-design У игрока четыре свободных гангстера.
 - [Прогон механики и карточка проверки гипотезы](.agents/skills/game-design/references/design-review-tools.md)
 - [Правила рабочей документации](.agents/skills/game-design/references/gdd-documentation.md)
 - [Правило синхронного перевода](AGENTS.md)
+- [Версии и история изменений документа](.agents/skills/game-design/references/document-history.md)
 
 ## Лицензия
 

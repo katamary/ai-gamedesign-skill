@@ -5,6 +5,7 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 ## System overview
 
 - **System / ID:** [name; replace the SYS prefix in all IDs with the system's short code].
+- **Document version:** [current version, e.g. 0.1.0].
 - **Last updated:** [DD.MM.YYYY].
 - **Author:** [name / not specified].
 - **Status and audience:** [draft, in review, or ready to implement; intended readers].
@@ -65,3 +66,11 @@ Cover a common scenario and a meaningful rejection or edge case. An unrun test h
 | SYS-Q-01 | [open question; link from the related branch or rule] | [implementation, acceptance, or a specific test] |
 
 **Readiness:** [what's specified and what still needs agreement or verification].
+
+## 7. Change history
+
+| Version | Date | What changed | Why | Where to look and what to recheck | Status |
+| --- | --- | --- | --- | --- | --- |
+| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
+
+Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.

@@ -6,6 +6,7 @@
 
 - **System code:** SYS.
 - **Author:** [document author].
+- **Document version:** [current version, e.g. 0.1.0].
 - **Last updated:** [DD.MM.YYYY].
 - **Document status:** [draft / in review / approved by design].
 - **Stage:** [prototype / system].
@@ -171,14 +172,18 @@ Check that the main scenario and meaningful branches of every story have accepta
 
 Keep **Works → Clear → Polished** distinct. Functional tests don't show whether the system is engaging or achieves the intended effect. Long-term impact may need to be tested after the implementation is ready.
 
-## 11. Open questions and changes
+## 11. Open questions
 
 | ID | Question | What it blocks | Owner / resolution |
 |---|---|---|---|
 | SYS-Q-01 | [unknown] | [rule, implementation, criterion, test] | [if known / not assigned] |
 
-| Date | Change and reason | Affected rules, stories, and tests | Decision status |
-|---|---|---|---|
-| [DD.MM.YYYY] | [change] | [IDs] | [proposed / approved by design] |
-
 **Readiness:** [what's defined, what still blocks implementation or acceptance, and the design decision].
+
+## 12. Change history
+
+| Version | Date | What changed | Why | Where to look and what to recheck | Status |
+| --- | --- | --- | --- | --- | --- |
+| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
+
+Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.

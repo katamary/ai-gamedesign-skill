@@ -8,7 +8,7 @@ Read the current project material and the user's latest clarifications first. Pr
 
 ## Ground rules
 
-- Use a **Last updated** field in DD.MM.YYYY format rather than a document version number. Update it when the content changes. A date is also enough for the change log. Keep the versions of tested builds and settings so tests can be reproduced.
+- Put **Document version** and **Last updated** (DD.MM.YYYY) in the header. After a substantive edit, update both fields and the log using the [document version and history guide](document-history.md). Track tested build and settings versions separately so tests remain reproducible.
 - Start with purpose: what gameplay problem the system addresses and what experience it creates. Then describe observable behavior, rules, and settings before exceptions and tests.
 - Write for people who weren't part of the discussion. Use short, connected paragraphs, specific actions, and consistent terms. Define specialized terms on first use. Avoid marketing claims and vague requirements such as “intuitive,” “fun,” or “balanced” without criteria.
 - Separate approved rules, proposals, hypotheses, and open questions. Examples should illustrate a rule without quietly adding one. Don't present an automatically generated document as approved by the game designer.
@@ -23,7 +23,7 @@ Read the current project material and the user's latest clarifications first. Pr
 
 These are useful parts of a GDD, not a requirement to create every file. Combine related topics in smaller projects.
 
-1. **GDD home page:** project purpose, document map, last updated dates and statuses, glossary or link to one, key decisions, and open questions.
+1. **GDD home page:** project purpose, document map, document versions, last updated dates and statuses, glossary or link to one, key decisions, and open questions.
 2. **Concept document:** product, player experience, design pillars, core gameplay, and scope. Adapt the skill's outline to the project. A one-pager is a companion, not a substitute for the GDD.
 3. **System and mechanic specs:** a spec per self-contained system, without duplicating shared rules.
 4. **Math models, balance, economy, and progression:** applicable formulas, resources, sources and sinks, parameters, pacing, and test scenarios. Spreadsheets can live separately and be linked.
@@ -43,7 +43,7 @@ The [system specification template](../assets/system-specification-template.md) 
 
 Use the sections you need and keep simple mechanics concise. Every system spec needs user stories and linked acceptance criteria:
 
-1. System overview: name, author, last updated date, status, audience, and the responsible game designer if known. The author and owner can differ. Don't invent either.
+1. System overview: name, author, document version, last updated date, status, audience, and the responsible game designer if known. The author and owner can differ. Don't invent either.
 2. Purpose, connection to the problem or hypothesis, and scope.
 3. User stories: the player's role, what they want to do or be able to do, and why. Include a detailed scenario with preconditions, player actions or events, condition checks, system responses, feedback, branches, and an end state. Link it to acceptance criteria and planned test cases.
 4. Entities and states, including the events, conditions, actions, and outcomes that cause transitions. When rules conflict, state their priority or flag the decision as open.
@@ -53,6 +53,7 @@ Use the sections you need and keep simple mechanics concise. Every system spec n
 8. Meaningful edge cases: for example, interruptions, repeated actions, and save/load behavior where relevant. Flag unresolved cases as questions, especially if they block implementation.
 9. Acceptance criteria for each story: starting state → action → observable expected outcome. Link to the relevant stories and rules. The criteria should support reproducible test cases, including important negative cases.
 10. Open questions, what they block, and links to decisions.
+11. Change history: an entry for each substantive edit, or a link to the shared log.
 
 An example of a clear rule: “If the doorstop is under load, the remove action leaves it in place.” Specify the rejection cue, how load is detected, and how it's relieved if those decisions are known. Otherwise, record them as open questions. The rule doesn't imply that a power outage closes the door or that an exoskeleton can relieve the load.
 

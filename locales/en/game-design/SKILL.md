@@ -58,6 +58,10 @@ In a review, state the last stage verified and what prevents the next one. If al
 
 Follow the format the user names. Don't omit testable conditions or responses just to save space. Replace placeholder IDs with real ones. Don't invent test results.
 
+## Document versions and history
+
+Whenever you make a substantive edit to a working document, update its version and add a change log entry. On request, show the history or compare versions without editing the document. Follow the [document version and history guide](references/document-history.md).
+
 ## Teaching examples
 
 Use neutral fictional examples by default. Use real project names or materials only within the author's permission. This skill doesn't authorize publishing or sharing materials.
