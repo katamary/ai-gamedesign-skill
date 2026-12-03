@@ -16,14 +16,15 @@
 
 Codex выбирает режим по задаче. Для обсуждения идеи достаточно короткого разбора. Для разработки используйте [компактный шаблон](.agents/skills/game-design/assets/feature-specification-compact.md), если сценарии и тесты удобно описать рядом с правилами. [Полный шаблон](.agents/skills/game-design/assets/system-specification-template.md) пригодится, когда нужно отдельно описать зависимости, покрытие требований или ход проверок.
 
-## Как подключить русскую версию
+## Быстрый старт: русская версия
 
-1. Скопируйте папку `.agents/skills/game-design/` из этого репозитория в `.agents/skills/` в корне своего проекта. Итоговый путь: `.agents/skills/game-design/SKILL.md`. Вместе с `SKILL.md` нужны папки `assets` и `references`.
-2. Откройте проект в Codex. Навык можно выбрать по имени `$game-design` или вызвать обычным запросом о механике. Если навык не появился, перезапустите Codex.
+1. [Скачайте ZIP](https://github.com/katamary/ai-gamedesign-skill/archive/refs/heads/main.zip) и распакуйте его. На GitHub та же кнопка находится в меню **Code → Download ZIP**.
+2. Чтобы **попробовать навык**, откройте распакованную папку `ai-gamedesign-skill-main` в Codex: русская версия уже лежит внутри. Чтобы **добавить навык в свой проект**, скопируйте из архива папку `.agents/skills/game-design/` целиком в `.agents/skills/` в корне проекта. Итоговый путь: `.agents/skills/game-design/SKILL.md`. Рядом с файлом должны остаться `assets` и `references`.
+3. В чате Codex наберите `$`, выберите **game-design** и отправьте [первый запрос](#первый-запрос).
 
-Устанавливайте только одну языковую версию в проект: у обеих одно имя навыка. Для английской версии см. [инструкцию на английском](README.en.md#install-the-english-edition).
+Если навык не появился, проверьте, что в Codex открыта нужная папка, а путь не содержит двух вложенных папок `game-design`. Затем перезапустите Codex. Если навык установлен и в проекте, и для всего пользователя, в списке могут быть два пункта с одинаковым именем.
 
-Подробнее: [где Codex ищет локальные навыки](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
+Для [английской версии](README.en.md#quick-start-english-edition) используется то же имя. При смене языка замените папку навыка целиком, не смешивайте файлы двух версий. [Где Codex ищет навыки](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
 
 ## Первый запрос
 

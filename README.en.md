@@ -16,12 +16,15 @@
 
 Codex chooses the mode based on the request. A quick discussion doesn't need a full spec. Use the [compact feature spec](locales/en/game-design/assets/feature-specification-compact.md) when the scenarios and tests fit alongside the rules. Use the [full system spec](locales/en/game-design/assets/system-specification-template.md) when dependencies, requirements coverage, or the test run log need separate sections.
 
-## Install the English edition
+## Quick start: English edition
 
-1. Copy the entire [English `game-design` folder](locales/en/game-design) into `.agents/skills/` at the root of your project. You should end up with `.agents/skills/game-design/SKILL.md` and the accompanying `assets` and `references` folders.
-2. Open the project in Codex and select `$game-design`. You can also describe the design task in plain language. If the skill doesn't appear, restart Codex.
+1. [Download the ZIP](https://github.com/katamary/ai-gamedesign-skill/archive/refs/heads/main.zip) and extract it. On GitHub, you can also choose **Code → Download ZIP**.
+2. Copy the entire [English `game-design` folder](locales/en/game-design) from `locales/en/` into `.agents/skills/` at the root of your project. To try it without touching an existing project, use a new empty folder. You should end up with `.agents/skills/game-design/SKILL.md` and the accompanying `assets` and `references` folders.
+3. Open that project in Codex, type `$`, select **game-design**, and send the [first prompt](#try-it).
 
-Install only one language edition per project: both use the same skill name. For the Russian edition, follow the [Russian README](README.md). See the [Codex skill discovery docs](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) for other installation locations.
+If the skill doesn't appear, check that Codex opened the right folder and that you don't have two nested `game-design` folders. Then restart Codex. If you have both a project and a user-wide installation, the skill picker may show two entries with the same name.
+
+Both editions use the same skill name. To switch languages, replace the whole project skill folder rather than mixing files from the two editions. For Russian, follow the [Russian quick start](README.md#быстрый-старт-русская-версия). [Where Codex looks for skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
 
 ## Try it
 
