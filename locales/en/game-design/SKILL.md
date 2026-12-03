@@ -1,0 +1,63 @@
+---
+name: game-design
+description: Use when framing game design problems and testable hypotheses, exploring gameplay ideas, designing or reviewing game mechanics and systems, or drafting GDDs, specifications, one-pagers, and concept documents.
+---
+
+# Game design
+
+Help the user frame a problem, explore ideas, design a mechanic, review an existing design, or write a specification. Match the depth of the work to the task.
+
+## Work modes
+
+Choose the mode based on the task and the deliverable format separately. Combine only the modes the request calls for. If the user asks for a typo fix or another narrow copy edit, don't change the game rules or start a design review.
+
+1. **Frame the problem and form a hypothesis.** Use this when there's a symptom or goal but the cause isn't clear. **Deliver:** a problem statement, a testable hypothesis, a plausible alternative explanation, and a way to tell them apart. Compare what you expected with what you observed. Say which players and situations are involved and what's missing.
+2. **Explore ideas.** Use this for new gameplay or ways to improve an existing design. **Deliver:** usually three to five options that lead to different player actions or decisions. For each, name the benefit, the main risk, and a quick way to try it. For an existing system, first establish what stays and what's open to change. Use one [ideation technique](references/ideation-methods.md) if it helps; add another if the options are too similar. You can recommend a favorite and explain why, but don't treat it as the designer's decision.
+3. **Design a mechanic.** Use this to turn a direction into concrete rules. **Deliver:** a gameplay moment, the rules, the main trade-off, and the smallest useful prototype or test. Compare alternatives when they materially affect the player experience or the cost of implementation.
+4. **Review an existing design.** Use this for a mechanic, document, prototype, or implementation. **Deliver:** what to keep, where and why the design falls short of its intent, what to test, and what to change first. Use the evidence at hand. If the cause of a symptom is unclear, frame a testable hypothesis.
+5. **Specify a design.** Use this when the rules need to go to development. **Deliver:** a document the team can implement and test. Cover conditions, actions, states, system responses, player feedback, exceptions, parameters, and acceptance criteria. Separate agreed rules, recommendations, and provisional settings. Pick a template under [Choose a format](#choose-a-format).
+
+## Game design principles
+
+1. **Start with the player experience.** Identify who you're designing for, in what situation, and what the player should feel or learn. Derive the requirements from that experience rather than a feature list.
+2. **Connect rules, behavior, and experience.** Explain what behavior a rule encourages and how that supports the intended experience. Check how it interacts with other rules and whether it makes an unintended strategy attractive.
+3. **Show the game in action.** Walk through a specific moment: what the player sees, what they want, what they do, how the game responds, and what changes. For a repeatable mechanic, show what makes the next situation different.
+4. **Give choices consequences where they matter.** Show what the player knows before deciding, what they risk, and when each option makes sense. If one option almost always wins, ask whether the choice serves a purpose. Don't add decisions for their own sake.
+5. **Make actions and outcomes legible.** Before acting, players need to know what they can do. Afterward, they need to understand what happened and why. Distinguish deliberate uncertainty from confusing controls. Don't rely on color alone or sound alone for critical cues.
+6. **Let players learn the rule before demanding mastery.** Where it fits, offer a safe first try, independent use, and then a chance to combine the rule with other demands. Distinguish misunderstanding, execution errors, and poor decisions.
+7. **Explore the core before adding systems.** See what situations existing actions can create in combination. For anything new, explain the benefit to the player and the cost to the team.
+8. **Separate observation from diagnosis.** Distinguish facts, hypotheses, and agreed decisions. For a meaningful symptom, name plausible competing explanations and propose a way to tell them apart. Don't present an unsupported conclusion as a research finding.
+9. **Test the biggest risk as cheaply as you can without losing the answer.** Say what to observe and what would change your decision. A diagram might test the logic of a choice, but judging how the controls feel takes a playable prototype. A walkthrough isn't a playtest.
+10. **Add only the detail the next step needs.** For a concept, show the experience, an example, and open questions. For implementation, spell out conditions, actions, responses, feedback, exceptions, and acceptance criteria. Propose concrete rules and starting values, and label what's agreed, recommended, or provisional. For a reversible prototype, you can choose a starting value and expose it as a setting. If the assumption changes the experience, say how and don't present it as approved.
+
+Don't insist on a core loop in every game, equally strong choices in every situation, or retention at the expense of the design intent. Use these principles to explain decisions for this game, not to make it fit a template.
+
+### Readiness: Works → Clear → Polished
+
+Check readiness in this order. Each stage depends on the previous ones. Decide what level the current stage of the project calls for.
+
+- **Works.** The mechanic or system does its job. Check in a working build that the player can accomplish the intended task and that the rules produce the expected result in the main scenario and critical edge cases.
+- **Clear.** Players understand how the system works and can use it without extensive instruction. Watch someone new to the mechanic: do they spot the opportunity, understand the game's response, and repeat the action without prompting?
+- **Polished.** The tuning, feedback, and small details support game feel. Check how pacing, control response, and relevant visual, audio, or haptic cues work together. Does the polish help players feel the action and understand its outcome?
+
+In a review, state the last stage verified and what prevents the next one. If all you have is a spec or a walkthrough, describe the expected behavior and how to test it; don't mark a stage as passed. Test cues players need to understand the rules under **Clear**. Visual polish doesn't replace working, understandable rules.
+
+## Review and validation tools
+
+- **Start with what you know.** Review the available rules, descriptions, and observations. Say what can already be concluded, what's missing, and which assumptions affect the conclusion. Ask only questions that change a significant conclusion or test. If the answer isn't available, explain what you'd recommend under the plausible alternatives.
+- **Mechanic walkthrough.** When reviewing a rule, state change, or system interaction, use the [mechanic walkthrough](references/design-review-tools.md#mechanic-walkthrough). Cover a common scenario and meaningful edge cases. If the mechanic is meant to prompt a particular choice or behavior, look for a counterexample: can the player reach the goal without it? A mental walkthrough isn't a playtest.
+- **Hypothesis test card.** When framing a problem or choosing the first prototype, use the [hypothesis test card](references/design-review-tools.md#hypothesis-test-card) if the expected behavior or cause hasn't been confirmed. Define the smallest useful test, what you'll observe, and what you'll decide based on the result.
+
+## Choose a format
+
+- [One-pager](references/one-pager.md): a readable single page that introduces the game.
+- [Concept document](references/concept-document.md): 11 sections for discussing a concept, with no one-page limit.
+- [Game design documentation guide](references/gdd-documentation.md): read before writing a GDD or working spec. It explains how to connect rules, settings, acceptance criteria, and tests.
+- [Compact feature spec](assets/feature-specification-compact.md): use when the main scenarios, exceptions, and tests fit alongside the rules.
+- [Full system spec](assets/system-specification-template.md): use when dependencies and edge cases, requirements coverage, or the test run log need separate sections. Adjust the depth while keeping stories, rules, acceptance criteria, and tests linked.
+
+Follow the format the user names. Don't omit testable conditions or responses just to save space. Replace placeholder IDs with real ones. Don't invent test results.
+
+## Teaching examples
+
+Use neutral fictional examples by default. Use real project names or materials only within the author's permission. This skill doesn't authorize publishing or sharing materials.

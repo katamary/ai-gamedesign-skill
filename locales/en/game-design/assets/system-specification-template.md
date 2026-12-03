@@ -1,0 +1,184 @@
+# [Game system name]
+
+> Replace the bracketed prompts. Mark undecided items TBD and link to an open question by its Q ID. Don't present proposals as approved rules. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
+
+## 1. System overview
+
+- **System code:** SYS.
+- **Author:** [document author].
+- **Last updated:** [DD.MM.YYYY].
+- **Document status:** [draft / in review / approved by design].
+- **Stage:** [prototype / system].
+- **Design owner:** [name or not assigned].
+- **Audience:** [design / development / QA / other].
+- **Design context:** [links to the problem, hypothesis, concept, and decisions].
+- **Implementation under test:** [build link and version, or not yet built].
+
+Document approval doesn't establish implementation readiness or mean tests have passed. Track these separately.
+
+## 2. Purpose and scope
+
+**Problem or goal:** [what should change in the game and why].
+
+**Intended player experience:** [what players should understand, do, and feel; connection to design pillars].
+
+**In scope:** [what the system owns].
+
+**Out of scope:** [significant exclusions and links to related systems].
+
+**Measure of success:** [observable behavior change or metric, how to compare, and data source; link to Q if undecided].
+
+## 3. User stories
+
+### SYS-US-01. [Short name for the player need]
+
+**Story:** I want to [do something or have a capability] so I can [achieve something meaningful in the game].
+
+**Context:** [when the need arises, which conditions matter, and the player's role if it affects the system].
+
+**Preconditions:** [system state, available controls, required resources, and conditions for starting].
+
+**Main scenario:**
+
+| Step | Player action / event | Conditions checked | System response and state change | Feedback |
+|---|---|---|---|---|
+| 1 | [what starts the interaction] | [check and rule link] | [what the system does] | [what the player sees, hears, or feels] |
+| 2 | [next action or event] | [condition for continuing] | [result of the step] | [player cue, or none] |
+
+[Add as many steps as needed. For a simple story, a numbered list with the same details is fine. Don't replace the steps with a general description of the system.]
+
+**Branches, alternatives, and rejected actions:**
+
+| Branch / originating step | Condition | System response and feedback | Continue / end | Rule / criterion |
+|---|---|---|---|---|
+| 1a / step 1 | [condition for rejection or alternative] | [what changes, what stays the same, and the player cue] | [return to step N or end] | [SYS-R / SYS-AC / Q] |
+
+[Cover only meaningful branches, including interruption and repeated input where relevant. If none apply, say so instead of including the table. Link unknown responses to Q.]
+
+**End state on success:** [system state and outcome for the player; controls, resources, and temporary states if they changed].
+
+**End state on rejection or interruption:** [for the relevant branches, or not applicable].  
+**Links:** rules SYS-R-01; criteria SYS-AC-01, SYS-AC-02.
+
+[Repeat for other player needs. Multiple tests for one need don't require separate stories.]
+
+## 4. Entities, states, and rules
+
+**Terms and entities:** [define the objects and conditions readers need to know].
+
+| Starting state | Event / action | Conditions | New state and result | Rule |
+|---|---|---|---|---|
+| [state] | [event] | [conditions] | [changes] | SYS-R-01 |
+
+### SYS-R-01. [Rule name]
+
+- **Status:** [approved / proposed / decision needed].
+- **Condition and action:** [what happens and under what circumstances].
+- **Outcome:** [what changes and what important state stays the same].
+- **Feedback:** [what the player sees, hears, or feels; link to UI or audio requirements if available].
+- **Rejected action / conflicting conditions:** [rejection outcome, priority rules, or Q link].
+
+## 5. Settings and math model
+
+**Balance status:** [provisional / approved; version and source link].
+
+| ID / variable | Parameter and effect | Data type | Units | Default | Range / constraints | Status / source |
+|---|---|---|---|---|---|---|
+| SYS-P-01 / [name] | [what it controls and how it affects play or balance] | [float / integer / boolean / curve / other] | [units or not applicable] | [value or TBD] | [limits and allowed range] | [decision / Q] |
+
+**Designer access to settings:** [where each parameter is edited: table, profile, asset, inspector, or panel; global or per instance; when changes take effect]. If the configuration surface hasn't been built, mark it as proposed. Keep data types and units separate.
+
+**Parameter dependencies:** [dependencies, shared sources in other systems, combination limits, and, for curves, the meaning of the axes and where the curve applies].
+
+**Test for each setting:** [scenario / AC / TC that checks the change; settings and build versions].
+
+**Formulas:** [equations, variable definitions, limits, and worked example, or not applicable].
+
+If parameters live in a separate table, link to the current source rather than copying the values.
+
+## 6. Dependencies and meaningful edge cases
+
+| Related system | Data or state read / changed | Risk or impact on the economy | How to test |
+|---|---|---|---|
+| [system] | [dependency] | [consequence] | [AC / TC / Q] |
+
+**Content:** [required objects, animations, sounds, and UI; links to inventory and requirements].
+
+**Edge cases:** [as applicable: interruption, repeated input, simultaneous events, save/load, and boundary values]. Link each important case to a rule and criterion or an open question.
+
+## 7. Acceptance criteria
+
+### SYS-AC-01. [Successful action]
+
+- **Story / rules:** SYS-US-01 / SYS-R-01.
+- **Given:** [unambiguous starting conditions].
+- **When:** [action or event].
+- **Then:** [observable outcome and feedback; link to the parameter rather than copying its value].
+- **Unresolved conditions:** [none / Q that blocks the test].
+
+### SYS-AC-02. [Rejected action or boundary case]
+
+- **Story / rules:** SYS-US-01 / [rejection rule].
+- **Given:** [rejection condition or boundary].
+- **When:** [action].
+- **Then:** [what happened, what didn't happen, and what feedback the player received].
+- **Unresolved conditions:** [none / Q].
+
+Give every story enough criteria to test it. Include rejected actions and boundaries when they follow from the rules. Leave unconfirmed behavior open.
+
+## 8. Test cases
+
+### SYS-TC-01. [What the test checks]
+
+- **Links:** SYS-US-01 → SYS-R-01 → SYS-AC-01.
+- **Test type:** [manual / automated; positive / negative / boundary].
+- **Preconditions:** [game state and reproducible setup].
+- **Test data:** [settings, save, scenario, and seed if randomness is involved].
+- **Environment:** [platform, controls, and other relevant conditions].
+
+| Step | Tester action | Expected observable outcome |
+|---|---|---|
+| 1 | [specific action] | [verifiable outcome] |
+| 2 | [next action] | [verifiable outcome] |
+
+- **State after the test / reset:** [what remains and how to set up the next run].
+- **Blocking questions:** [none / Q].
+
+[Repeat for rejected actions, boundaries, and other criteria. Don't use “the system works correctly” as an expected outcome.]
+
+### Test run log
+
+| Test | Build / settings | Date / tester | Actual result | Status | Evidence / issue |
+|---|---|---|---|---|---|
+| SYS-TC-01 | [version / settings] | — | Not tested | Not run | — |
+
+Statuses: Not run, Passed, Failed, Blocked. For a blocked test, record the reason. Fill in results only after running the test. Use a new entry for each rerun.
+
+## 9. Requirements coverage
+
+| Story | Rules | Criteria | Test cases | Gaps |
+|---|---|---|---|---|
+| SYS-US-01 | SYS-R-01 | SYS-AC-01, SYS-AC-02 | SYS-TC-01, [rejection test] | [Q / test missing / none] |
+
+Check that the main scenario and meaningful branches of every story have acceptance criteria. Give each criterion a test or an explicit gap. Cite the story step or branch in criteria and tests when it helps identify the behavior being tested. Link only to existing IDs and leave blockers visible even when the coverage table looks complete.
+
+## 10. Player experience validation
+
+- **Playtest question:** [what you want to learn about player understanding or behavior].
+- **Scenario and audience:** [test conditions].
+- **Observations and metrics:** [what you measure and how you distinguish success, failure, and inconclusive evidence].
+- **Result and design decision:** [not tested / evidence link and conclusion].
+
+Keep **Works → Clear → Polished** distinct. Functional tests don't show whether the system is engaging or achieves the intended effect. Long-term impact may need to be tested after the implementation is ready.
+
+## 11. Open questions and changes
+
+| ID | Question | What it blocks | Owner / resolution |
+|---|---|---|---|
+| SYS-Q-01 | [unknown] | [rule, implementation, criterion, test] | [if known / not assigned] |
+
+| Date | Change and reason | Affected rules, stories, and tests | Decision status |
+|---|---|---|---|
+| [DD.MM.YYYY] | [change] | [IDs] | [proposed / approved by design] |
+
+**Readiness:** [what's defined, what still blocks implementation or acceptance, and the design decision].

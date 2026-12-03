@@ -1,0 +1,94 @@
+# Game design documentation guide
+
+## Purpose and scope
+
+A GDD is a maintained record of the player experience, rules, systems, and content. It should give the team enough information to implement and test the same design. A small project may use one document with sections; a larger team may use a linked set. Choose the level of detail based on the audience, stage, and cost of ambiguity. Don't create empty documents for systems that don't apply.
+
+Read the current project material and the user's latest clarifications first. Preserve the established structure, terminology, and other people's edits. Agreed decisions take precedence over earlier drafts. If you can't resolve a conflict, point it out and ask for the decision you need; don't silently pick a side.
+
+## Ground rules
+
+- Use a **Last updated** field in DD.MM.YYYY format rather than a document version number. Update it when the content changes. A date is also enough for the change log. Keep the versions of tested builds and settings so tests can be reproduced.
+- Start with purpose: what gameplay problem the system addresses and what experience it creates. Then describe observable behavior, rules, and settings before exceptions and tests.
+- Write for people who weren't part of the discussion. Use short, connected paragraphs, specific actions, and consistent terms. Define specialized terms on first use. Avoid marketing claims and vague requirements such as “intuitive,” “fun,” or “balanced” without criteria.
+- Separate approved rules, proposals, hypotheses, and open questions. Examples should illustrate a rule without quietly adding one. Don't present an automatically generated document as approved by the game designer.
+- For each rule, name the condition, action or event, outcome, and feedback. Explain rejected actions and conflicts if they affect implementation. Don't invent values or technical limits to fill a table.
+- For parameters, include a value or mark it TBD, and specify units, meaning, and the applicable range. For formulas, define terms and constraints and show a worked example. Distinguish provisional tuning from approved values.
+- Keep one current definition of each rule or parameter; link to it from elsewhere. If you need a temporary copy, link back to its source and version.
+- Use tables for settings, states, and comparisons; lists for steps; and diagrams for complex transitions. Explain the logic in prose rather than turning a narrative into a wide table.
+- Separate design requirements from implementation. Cover architecture, classes, and engine nodes only when necessary or requested; otherwise link to technical documentation.
+- For a change, record the reason, status, and affected documents. Don't rewrite unrelated sections or claim the code or balance values are in sync unless you've checked.
+
+## Suggested document set
+
+These are useful parts of a GDD, not a requirement to create every file. Combine related topics in smaller projects.
+
+1. **GDD home page:** project purpose, document map, last updated dates and statuses, glossary or link to one, key decisions, and open questions.
+2. **Concept document:** product, player experience, design pillars, core gameplay, and scope. Adapt the skill's outline to the project. A one-pager is a companion, not a substitute for the GDD.
+3. **System and mechanic specs:** a spec per self-contained system, without duplicating shared rules.
+4. **Math models, balance, economy, and progression:** applicable formulas, resources, sources and sinks, parameters, pacing, and test scenarios. Spreadsheets can live separately and be linked.
+5. **Game structure and level design:** map of episodes or levels, objectives, entry and exit conditions, alternate routes, threats, dependencies, and content needs.
+6. **Narrative:** world, plot, character arcs, scripted events, dialogue, and the conditions that trigger them, at the depth the game needs.
+7. **Controls, UI, and feedback:** player actions, screens, states, success and failure cues, onboarding, and accessibility. These can be working GDD documents without becoming new sections in the concept document.
+8. **Content inventory:** entity types and instances, parameters, how they're used, and links to art, animation, audio, and text requirements. Separate scope estimates from the approved list.
+9. **Testing and decisions:** acceptance criteria, scenarios, playtest records, hypotheses, findings, and a decision log. Link each to the version of the system under test.
+
+Production plans, budgets, marketing, technical architecture, and art bibles are related documents. Don't use them in place of game design rules or copy them wholesale into the GDD.
+
+## Working system specification
+
+Use the [compact template](../assets/feature-specification-compact.md) when scenarios and tests fit alongside the rules. Keep each relevant step or branch linked to its rule, acceptance criterion, and test. Choose the [full template](../assets/system-specification-template.md) when dependencies, requirements coverage, or the test run log need separate sections.
+
+The [system specification template](../assets/system-specification-template.md) includes user stories, rules, acceptance criteria, test cases, and a run log. It provides a structure, not approved requirements for a particular game.
+
+Use the sections you need and keep simple mechanics concise. Every system spec needs user stories and linked acceptance criteria:
+
+1. System overview: name, author, last updated date, status, audience, and the responsible game designer if known. The author and owner can differ. Don't invent either.
+2. Purpose, connection to the problem or hypothesis, and scope.
+3. User stories: the player's role, what they want to do or be able to do, and why. Include a detailed scenario with preconditions, player actions or events, condition checks, system responses, feedback, branches, and an end state. Link it to acceptance criteria and planned test cases.
+4. Entities and states, including the events, conditions, actions, and outcomes that cause transitions. When rules conflict, state their priority or flag the decision as open.
+5. Rules, limits, rejection cases, and player feedback.
+6. Settings and math model: include a table of tunable parameters with IDs or names, purpose and effect, type, units, default value, applicable range or limits, and status. Explain where the designer edits each value, what it affects, when it applies, and its dependencies and tests. Label a configuration method as proposed until implemented. Add formulas, constraints, and a worked example where relevant. Don't duplicate other systems' parameters. If nothing is tunable, say so.
+7. Dependencies on other systems, economy, and content.
+8. Meaningful edge cases: for example, interruptions, repeated actions, and save/load behavior where relevant. Flag unresolved cases as questions, especially if they block implementation.
+9. Acceptance criteria for each story: starting state → action → observable expected outcome. Link to the relevant stories and rules. The criteria should support reproducible test cases, including important negative cases.
+10. Open questions, what they block, and links to decisions.
+
+An example of a clear rule: “If the doorstop is under load, the remove action leaves it in place.” Specify the rejection cue, how load is detected, and how it's relieved if those decisions are known. Otherwise, record them as open questions. The rule doesn't imply that a power outage closes the door or that an exoskeleton can relieve the load.
+
+## User stories and test cases
+
+Maintain the chain **user story → rules and acceptance criteria → test cases → test results**. A story describes a player need, not a programming task. Start each story with “I want to [do something or have a capability] so I can [achieve something meaningful in the game].” Don't add “As a player” or “As a [role].” If the role matters, put it in the story context.
+
+Give each story a short ID, context, the action, its value, and acceptance criteria in Given → When → Then format or an equivalent. Cover the main uses, significant alternatives and rejections, and boundaries. Don't create a separate story for every exception. One story can have several criteria and tests.
+
+Every story needs a detailed scenario. The “I want to … so I can …” statement alone isn't enough. Include:
+
+- **Preconditions:** system state, available controls, and resources needed to start.
+- **Numbered steps:** player action or event → condition checked → system response and state change → observable feedback. Say which checks come first when order matters.
+- **Branches:** the step number, condition for the alternative or rejection, system response and feedback, and whether it returns to a specific step or ends. Cover interruptions and repeated input when they matter.
+- **End state:** success and significant alternatives, including what happens to controls, resources, and temporary states if they changed.
+- **Links:** relevant rules and parameters, acceptance criteria, and tests. Give significant branches a criterion and a test or explicitly mark the gap.
+
+A scenario should make sense on its own without becoming another source for shared rules or numbers. Link to their current definitions. Use a table or numbered list, whichever is easier to read without deep nesting. Mark an unknown response with a Q ID rather than inventing it. If there are no meaningful branches, say so. There's enough detail when developers and testers don't have to guess how the system behaves. The scenario describes an interaction; the criteria state what must happen; the test gives a reproducible check with concrete data.
+
+Acceptance criteria should let a tester write a case with preconditions, test data, steps, and an observable expected outcome. Link the case to the story, criterion, and tested version. Record the actual result and status only after running the test. Don't mark unrun checks as passed. Build a full test catalog when needed, but always give the system spec stories and enough criteria to derive one.
+
+**Example:** “US-01. I want to retrieve a doorstop after relieving the load so I can use it elsewhere.” If the governing rules are approved, the criteria cover removal without load and rejection under load. For rejection: **Given** a doorstop is installed and under load, **when** the player tries to remove it, **then** the doorstop stays in place. Use the requirements to define how to reproduce the load and what feedback to expect, or flag those as open questions blocking the affected tests. Don't invent them just to complete the test.
+
+When a rule changes, check its stories, criteria, and tests. Stories complement the state and rule spec; they don't replace it. Functional tests don't show whether play is engaging.
+
+## Match the stage of development
+
+Documents gain detail through **Problem → Hypothesis → Prototype → System**:
+
+- **Problem:** problem statement, evidence, audience, desired effect, and constraints.
+- **Hypothesis:** possible solutions, why they might work, effects on related systems or economy, and how to test them. Don't write a full spec before choosing a direction.
+- **Prototype:** a spec at the appropriate level, a provisional math model, settings, and test results.
+- **System:** current integration spec, final balance values, acceptance criteria, and the analysis of the final playtest.
+
+At each stage, capture the question, test, evidence, analysis, and design decision. For prototypes and systems use **Works → Clear → Polished**, without postponing feedback needed for understanding. Record implementation readiness separately from evidence that the design works as intended. Rule checks and simulations don't replace playtests with people. Attribute numerical findings and don't invent measurements.
+
+## Document readiness check
+
+Can readers understand the purpose, actions, rules, and consequences? Can developers implement the described cases and can QA tell what to expect? Check that unknowns are visible, terms and examples match the rules and settings, dependencies are documented, and key rules have one source. Each user story needs acceptance criteria that support test cases, with unresolved test conditions clearly marked. A spec with open implementation blockers isn't ready to implement.

@@ -1,5 +1,7 @@
 # Game Design Skill для Codex
 
+Русский · [English](README.en.md)
+
 `$game-design` помогает разобрать проблему в игре, найти идеи для геймплея, спроектировать механику и описать её для разработки. Покажите правило, сценарий или наблюдение. Codex поможет разобрать, что игрок делает и как отвечает игра, а затем предложит, что проверить или изменить первым.
 
 ## Когда пригодится
@@ -14,10 +16,12 @@
 
 Codex выбирает режим по задаче. Для обсуждения идеи достаточно короткого разбора. Для разработки используйте [компактный шаблон](.agents/skills/game-design/assets/feature-specification-compact.md), если сценарии и тесты удобно описать рядом с правилами. [Полный шаблон](.agents/skills/game-design/assets/system-specification-template.md) пригодится, когда нужно отдельно описать зависимости, покрытие требований или ход проверок.
 
-## Как подключить навык к проекту
+## Как подключить русскую версию
 
 1. Скопируйте папку `.agents/skills/game-design/` из этого репозитория в `.agents/skills/` в корне своего проекта. Итоговый путь: `.agents/skills/game-design/SKILL.md`. Вместе с `SKILL.md` нужны папки `assets` и `references`.
 2. Откройте проект в Codex. Навык можно выбрать по имени `$game-design` или вызвать обычным запросом о механике. Если навык не появился, перезапустите Codex.
+
+Устанавливайте только одну языковую версию в проект: у обеих одно имя навыка. Для английской версии см. [инструкцию на английском](README.en.md#install-the-english-edition).
 
 Подробнее: [где Codex ищет локальные навыки](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
 
@@ -41,3 +45,4 @@ $game-design У игрока четыре свободных гангстера.
 - [Методы поиска идей](.agents/skills/game-design/references/ideation-methods.md)
 - [Прогон механики и карточка проверки гипотезы](.agents/skills/game-design/references/design-review-tools.md)
 - [Правила рабочей документации](.agents/skills/game-design/references/gdd-documentation.md)
+- [Правило синхронного перевода](AGENTS.md)
