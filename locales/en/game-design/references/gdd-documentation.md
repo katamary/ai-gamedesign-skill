@@ -8,6 +8,8 @@ Read the current project material and the user's latest clarifications first. Pr
 
 ## Ground rules
 
+- **Separate the design from process notes.** Keep asides such as “still a draft” or “checked on paper” out of mechanic, system, and story descriptions. Drop a note if it does not affect what happens next. Put any pending decision, unknown condition, or outstanding check in a single **Open Questions** section, one item per issue. Say what needs deciding or checking and, when relevant, what it blocks. For example, instead of writing “the build hasn't been tested” under readiness criteria, add this open question: “Check in the build that repeating the action doesn't grant the reward twice.” Leave the criteria themselves intact. If the document needs a test run log, keep actual results there.
+
 - Put **Document version** and **Last updated** (DD.MM.YYYY) in the header. After a substantive edit, update both fields and the log using the [document version and history guide](document-history.md). Track tested build and settings versions separately so tests remain reproducible.
 - Start with purpose: what gameplay problem the system addresses and what experience it creates. Then describe observable behavior, rules, and settings before exceptions and tests.
 - Write for people who weren't part of the discussion. Use short, connected paragraphs, specific actions, and consistent terms. Define specialized terms on first use. Avoid marketing claims and vague requirements such as “intuitive,” “fun,” or “balanced” without criteria.
