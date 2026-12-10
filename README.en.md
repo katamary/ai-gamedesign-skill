@@ -46,6 +46,9 @@ A walkthrough can expose contradictions and missing cases. To find out whether p
 - [Ideation techniques](locales/en/game-design/references/ideation-methods.md)
 - [Mechanic walkthrough and hypothesis test card](locales/en/game-design/references/design-review-tools.md)
 - [Game design documentation guide](locales/en/game-design/references/gdd-documentation.md)
+- [One-pager](locales/en/game-design/references/one-pager.md): the game's essence and key facts at a glance.
+- [Concept document](locales/en/game-design/references/concept-document.md): the high-level GDD.
+- [Glossary](locales/en/game-design/references/glossary.md): project terminology and how to approve new entries.
 - [Translation policy](AGENTS.md)
 - [Document versions and change history](locales/en/game-design/references/document-history.md)
 

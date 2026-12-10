@@ -18,9 +18,11 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 
 ## 2. Rules and states
 
-| ID | Condition or event | Rule and state transition |
-| --- | --- | --- |
-| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] |
+Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters; link unknowns to an open question. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
+
+| ID | Condition or event | Rule and state transition | Status / source |
+| --- | --- | --- | --- |
+| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] | [Approved / proposed / open question ID] |
 
 **States:** [states of key entities and allowed transitions]. Link to rules owned by other systems instead of duplicating them.
 

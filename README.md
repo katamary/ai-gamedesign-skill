@@ -46,6 +46,9 @@ $game-design У игрока четыре свободных гангстера.
 - [Методы поиска идей](.agents/skills/game-design/references/ideation-methods.md)
 - [Прогон механики и карточка проверки гипотезы](.agents/skills/game-design/references/design-review-tools.md)
 - [Правила рабочей документации](.agents/skills/game-design/references/gdd-documentation.md)
+- [Одностраничник](.agents/skills/game-design/references/one-pager.md): суть и паспорт игры для быстрого знакомства.
+- [Концепт-документ](.agents/skills/game-design/references/concept-document.md): верхнеуровневый ГДД.
+- [Глоссарий](.agents/skills/game-design/references/glossary.md): проектные термины и порядок их согласования.
 - [Правило синхронного перевода](AGENTS.md)
 - [Версии и история изменений документа](.agents/skills/game-design/references/document-history.md)
 

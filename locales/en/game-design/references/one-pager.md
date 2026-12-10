@@ -2,7 +2,9 @@
 
 ## Purpose
 
-Use one readable page to explain what the game is, what the player does, why it's engaging, and what sets it apart. Write for the team, a publisher, or a competition panel, as appropriate. Don't ask who the reader is if the context already tells you.
+The one-pager is for people first. In one readable page, it gives them the essence of the project and the game's key facts. The reader should quickly grasp who they play, what they do, what they're trying to achieve, and what sets the game apart. Write for the team, a publisher, or a competition panel, as appropriate; don't ask who the reader is if you already know.
+
+Keep the essentials: title and logline, game at a glance, the intended player experience, and the key action or choice. Include other blocks only if they help this reader understand the project. Don't turn the page into a GDD directory or an index for AI. If it conflicts with working documents, check the [concept](concept-document.md) for intent and the specs for detailed rules.
 
 ## Suggested layout
 

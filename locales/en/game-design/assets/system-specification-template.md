@@ -71,7 +71,11 @@ Document approval doesn't establish implementation readiness or mean tests have 
 |---|---|---|---|---|
 | [state] | [event] | [conditions] | [changes] | SYS-R-01 |
 
+<a name="sys-r-01"></a>
+
 ### SYS-R-01. [Rule name]
+
+Keep the rule ID stable across renames and translations. Link directly to this section; in Markdown with explicit anchors, use `#sys-r-01`. When referencing another document, include the ID and point to the exact section. Don't redefine terms from the [glossary](../references/glossary.md).
 
 - **Status:** [approved / proposed / decision needed].
 - **Condition and action:** [what happens and under what circumstances].

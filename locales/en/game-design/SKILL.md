@@ -1,6 +1,6 @@
 ---
 name: game-design
-description: Use when framing game design problems and testable hypotheses, exploring gameplay ideas, designing or reviewing game mechanics and systems, or drafting GDDs, specifications, one-pagers, and concept documents.
+description: Use when framing game design problems and testable hypotheses, exploring gameplay ideas, designing or reviewing game mechanics and systems, or drafting GDDs, specifications, one-pagers, concept documents, and project glossaries.
 ---
 
 # Game design
@@ -56,9 +56,10 @@ In a review, state the last stage verified and what prevents the next one. If al
 
 **Keep process notes out of the design.** In GDDs, specifications, and narrative documents, describe the mechanic, system, or story without commentary on the work in progress. Collect pending decisions, unknown conditions, and outstanding checks as separate items in a single **Open Questions** section. Do not repeat them throughout the document; cross-reference an item briefly when it affects a rule or dependency. Keep readiness criteria separate from test progress.
 
-- [One-pager](references/one-pager.md): a readable single page that introduces the game.
-- [Concept document](references/concept-document.md): 11 sections for discussing a concept, with no one-page limit.
-- [Game design documentation guide](references/gdd-documentation.md): read before writing a GDD or working spec. It explains how to connect rules, settings, acceptance criteria, and tests.
+- [One-pager](references/one-pager.md): the essence and key facts of the game on one page, for people first.
+- [Concept document](references/concept-document.md): the high-level GDD that keeps the idea coherent for people and AI.
+- [Game design documentation guide](references/gdd-documentation.md): the structure of a GDD and how to read only the sections and direct links a task needs.
+- [Glossary](references/glossary.md): for a new project-specific term or one coined by the user, propose a definition and ask whether to add it. Don't write an entry before approval.
 - [Compact feature spec](assets/feature-specification-compact.md): use when the main scenarios, exceptions, and tests fit alongside the rules.
 - [Full system spec](assets/system-specification-template.md): use when dependencies and edge cases, requirements coverage, or the test run log need separate sections. Adjust the depth while keeping stories, rules, acceptance criteria, and tests linked.
 

@@ -4,7 +4,9 @@ Use this structure as a starting point. The project and its audience take priori
 
 ## Purpose and level of detail
 
-A concept document gives a concise but complete account of the game's concept. It's a shorter form of a game design document, not a full GDD. Cover the important parts of the game and how its systems fit together, with enough detail to discuss and test the concept. Leave exhaustive specifications, complete content inventories, exact balance values, and technical implementation for later documents.
+The concept document is the **high-level GDD**. It keeps the idea coherent by explaining, to people and AI alike, who the player gets to be, what they do, why that experience matters, and how the systems create it together. Use it to assess changes. When a proposed mechanic conflicts with an agreed pillar or falls outside the scope, flag the conflict rather than quietly rewriting the concept.
+
+For a small game, the concept may be the main working document. For a larger one, link from each system overview to its current spec and from project-specific terms to the glossary. Leave exact balance values, transitions, exceptions, and tests in their own documents. Don't copy them into the concept for the sake of completeness.
 
 ## Document structure
 
@@ -33,4 +35,4 @@ A concept document gives a concise but complete account of the game's concept. I
 
 ## Final check
 
-Can a reader understand the product, experience, player actions and decisions, how the systems work together, progression, creative direction, differentiators, and scope? Check that the overview matches the rest and that the mechanics, progression, and pillars don't contradict one another. Keep agreed decisions separate from hypotheses and open questions. The document should still be a concise account of the concept, not a full GDD.
+Can a reader understand the product, experience, player actions and decisions, how the systems work together, progression, creative direction, differentiators, and scope? Check that the overview matches the rest and that the mechanics, progression, and pillars don't contradict one another. Keep agreed decisions separate from hypotheses and open questions. The document should explain the overall intent and lead readers to detailed rules without replacing them.

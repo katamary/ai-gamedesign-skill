@@ -1,6 +1,6 @@
 ---
 name: game-design
-description: Use when clarifying game-design problems and hypotheses, finding gameplay ideas, designing or reviewing game mechanics and systems, or drafting GDDs, specifications, One Pagers, and concept documents.
+description: Use when clarifying game-design problems and hypotheses, finding gameplay ideas, designing or reviewing game mechanics and systems, or drafting GDDs, specifications, One Pagers, concept documents, and project glossaries.
 ---
 
 # Гейм-дизайн
@@ -56,9 +56,10 @@ description: Use when clarifying game-design problems and hypotheses, finding ga
 
 **Не засоряй описание служебными комментариями.** В ГДД, спецификациях и сюжетных документах описывай саму механику, систему или сюжет без заметок о процессе работы. Все нерешённые решения, неизвестные условия и оставшиеся проверки собери отдельными пунктами в одном разделе **«Открытые вопросы»**. Не дублируй их по тексту; если нужно показать зависимость, дай короткую ссылку на пункт. Критерии готовности оставляй критериями, без отчёта о ходе проверок.
 
-- [Одностраничник (One Pager)](references/one-pager.md): одна читаемая страница для быстрого знакомства с игрой.
-- [Концепт-документ](references/concept-document.md): 11 разделов для обсуждения концепции. Ограничение одной страницы не действует.
-- [Правила рабочей документации](references/gdd-documentation.md): прочитай перед подготовкой ГДД или рабочей спецификации. Там описано, как связывать правила, настройки, критерии приёмки и проверки.
+- [Одностраничник](references/one-pager.md): суть и паспорт игры на одной странице, прежде всего для человека.
+- [Концепт-документ](references/concept-document.md): верхнеуровневый ГДД, который удерживает целостность идеи для людей и ИИ.
+- [Правила рабочей документации](references/gdd-documentation.md): структура ГДД и порядок чтения по задаче; открывай только нужные разделы и прямые ссылки.
+- [Глоссарий](references/glossary.md): при новом уникальном или придуманном пользователем проектном термине предложи определение и спроси, добавлять ли его. Не вноси запись без предварительного подтверждения.
 - [Компактная спецификация](assets/feature-specification-compact.md): для фичи, чьи основные сценарии, исключения и тесты удобно описать рядом с правилами.
 - [Полная спецификация](assets/system-specification-template.md): когда нужно отдельно описать зависимости и крайние случаи, показать, какие требования покрыты тестами, или вести протокол прогонов. Адаптируй объём, сохраняя связь историй с правилами, критериями и тестами.
 

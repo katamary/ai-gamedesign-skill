@@ -21,12 +21,28 @@ Read the current project material and the user's latest clarifications first. Pr
 - Separate design requirements from implementation. Cover architecture, classes, and engine nodes only when necessary or requested; otherwise link to technical documentation.
 - For a change, record the reason, status, and affected documents. Don't rewrite unrelated sections or claim the code or balance values are in sync unless you've checked.
 
+## Read only what the task needs
+
+Use one working document for people and agents alike. A person can read it in order; an agent should be able to answer from the relevant section and its direct links.
+
+1. Start with any material the user already supplied. If you don't know where the answer lives, look it up by document map, ID, or term. Use the concept for design intent, the spec for precise behavior, and the glossary for definitions.
+2. Distinguish design intent, the current requirement, and behavior in a particular build. Check the rule's status and the document revision. A claim about a build needs evidence from that build or other evidence of implementation. Acceptance criteria alone don't prove anything passed.
+3. Read the relevant rule and follow only the settings, definitions, dependencies, or tests that affect the answer. When sources disagree, check revisions and the decision record. Don't treat a newer draft as an approved rule. Name any gap you can't resolve.
+4. Stop once you have enough evidence. In the answer, give the ID and a link to the relevant section. Read change history when asked what changed, when currency is uncertain, or when sources conflict.
+
+When writing:
+
+- Keep rule, setting, and question IDs stable across renames, translations, and moves. Never assign an old ID to a different rule. Update links when a section moves. Link to the exact rule, setting, or section rather than a whole file when possible.
+- Name the object and situation in the heading. Give each rule enough local context: trigger and conditions, outcome, relevant state that stays unchanged, and feedback. Specify order or boundaries if they affect the outcome. Link to another rule's definition instead of restating it.
+- In Markdown that supports explicit anchors, use a stable anchor derived from the ID, such as `#sys-r-01`. Otherwise link to the relevant section and give the searchable ID beside the link. A row is enough in the compact spec unless it needs a direct link of its own.
+- On larger projects, you can build the map from document headers, purpose statements, and section headings. Don't maintain a parallel GDD for AI or require a separate machine format. Give table columns clear headers; don't make requirements depend on color, a screenshot, or an unlabeled column.
+
 ## Suggested document set
 
 These are useful parts of a GDD, not a requirement to create every file. Combine related topics in smaller projects.
 
-1. **GDD home page:** project purpose, document map, document versions, last updated dates and statuses, glossary or link to one, key decisions, and open questions.
-2. **Concept document:** product, player experience, design pillars, core gameplay, and scope. Adapt the skill's outline to the project. A one-pager is a companion, not a substitute for the GDD.
+1. **GDD home page:** a map of current documents with their purpose, revision, and status. Link to the concept, glossary, and working specs. On a small project, the map can live in the concept; don't maintain duplicate maps.
+2. **[Concept document](concept-document.md):** the high-level GDD and source of design intent for people and AI. It ties together the experience, pillars, loops, system interactions, progression, and scope. The [one-pager](one-pager.md) introduces the game and its key facts to a human reader; it is not the source of detailed rules. Keep project-specific and complex terms in the [glossary](glossary.md).
 3. **System and mechanic specs:** a spec per self-contained system, without duplicating shared rules.
 4. **Math models, balance, economy, and progression:** applicable formulas, resources, sources and sinks, parameters, pacing, and test scenarios. Spreadsheets can live separately and be linked.
 5. **Game structure and level design:** map of episodes or levels, objectives, entry and exit conditions, alternate routes, threats, dependencies, and content needs.
