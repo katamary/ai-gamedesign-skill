@@ -30,7 +30,17 @@ Use one working document for people and agents alike. A person can read it in or
 3. Read the relevant rule and follow only the settings, definitions, dependencies, or tests that affect the answer. When sources disagree, check revisions and the decision record. Don't treat a newer draft as an approved rule. Name any gap you can't resolve.
 4. Stop once you have enough evidence. In the answer, give the ID and a link to the relevant section. Read change history when asked what changed, when currency is uncertain, or when sources conflict.
 
-When writing:
+<a name="write-for-search"></a>
+
+## Write for search
+
+1. **Find the source before adding a section.** Look for an existing rule, setting, or definition first. Update it at its authoritative location and link to it from other documents. The concept holds design intent and points to specs; the one-pager is not a GDD directory. If you add or move a document, update its entry in the document map.
+2. **Use words a colleague would search for.** Name the object and situation: “Restore a job result after quitting” works better than “Interruptions” on its own. Keep the stable ID for exact links. The section should make sense on its own: state the trigger, decisive conditions, outcome, and feedback or unchanged state where relevant. Include scope or version when it changes the answer. Use approved aliases from the [glossary](glossary.md); ask before recording new project terms or definitions.
+3. **Check that someone can find the answer.** Write one or two natural questions a developer or tester might ask without knowing the ID or heading. Use the project's search or follow headings, terms, and links. Check that the first useful source answers the question, points to a dependency, or makes an unresolved question visible. After a move or rename, check affected links. Without a search tool, this is a manual navigation check, not a token benchmark.
+
+For example, “If I quit during the roll, can I get paid twice?” should lead to the rule for restoring a saved result. “Was that checked in a build?” should lead to the run record or to an explicit gap in the evidence, not back to the rule as proof.
+
+Supporting conventions:
 
 - Keep rule, setting, and question IDs stable across renames, translations, and moves. Never assign an old ID to a different rule. Update links when a section moves. Link to the exact rule, setting, or section rather than a whole file when possible.
 - Name the object and situation in the heading. Give each rule enough local context: trigger and conditions, outcome, relevant state that stays unchanged, and feedback. Specify order or boundaries if they affect the outcome. Link to another rule's definition instead of restating it.
