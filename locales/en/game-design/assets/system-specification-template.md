@@ -1,6 +1,8 @@
 # [Game system name]
 
-> Replace the bracketed prompts. Mark undecided items TBD and link to an open question by its Q ID. Don't present proposals as approved rules. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
+**At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
+
+> Replace the bracketed prompts. Describe undecided details only in Open questions. In the relevant section, link to the Q ID. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
 
 ## 1. System overview
 
@@ -29,7 +31,9 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 **Measure of success:** [observable behavior change or metric, how to compare, and data source; link to Q if undecided].
 
-## 3. User stories
+## 3. Player scenarios
+
+**Write one scenario per player goal.** Start with the initial state, number the steps (player action, system response, and feedback when needed), and state the outcome. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
 
 ### SYS-US-01. [Short name for the player need]
 
@@ -77,7 +81,7 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 Keep the rule ID stable across renames and translations. Link directly to this section; in Markdown with explicit anchors, use `#sys-r-01`. When referencing another document, include the ID and point to the exact section. Don't redefine terms from the [glossary](../references/glossary.md).
 
-- **Status:** [approved / proposed / decision needed].
+- **Status:** [approved / Q ID].
 - **Condition and action:** [what happens and under what circumstances].
 - **Outcome:** [what changes and what important state stays the same].
 - **Feedback:** [what the player sees, hears, or feels; link to UI or audio requirements if available].
@@ -107,11 +111,20 @@ If parameters live in a separate table, link to the current source rather than c
 |---|---|---|---|
 | [system] | [dependency] | [consequence] | [AC / TC / Q] |
 
-**Content:** [required objects, animations, sounds, and UI; links to inventory and requirements].
-
 **Edge cases:** [as applicable: interruption, repeated input, simultaneous events, save/load, and boundary values]. Link each important case to a rule and criterion or an open question.
 
-## 7. Acceptance criteria
+
+## 7. Interface and content
+
+[State and rule link → what the player needs to know or do → interface feedback → required copy, art, animation, effects, or sound. Include only needed assets and states; link to a separate asset list when useful.]
+
+## 8. Analytics and telemetry
+
+[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; put undecided items in Open questions.]
+
+Omit analytics when it is out of scope. If it is needed but not yet agreed, record the blocker in Open questions.
+
+## 9. Acceptance criteria
 
 ### SYS-AC-01. [Successful action]
 
@@ -131,7 +144,7 @@ If parameters live in a separate table, link to the current source rather than c
 
 Give every story enough criteria to test it. Include rejected actions and boundaries when they follow from the rules. Leave unconfirmed behavior open.
 
-## 8. Test cases
+## 10. Test cases
 
 ### SYS-TC-01. [What the test checks]
 
@@ -159,7 +172,7 @@ Give every story enough criteria to test it. Include rejected actions and bounda
 
 Statuses: Not run, Passed, Failed, Blocked. For a blocked test, record the reason. Fill in results only after running the test. Use a new entry for each rerun.
 
-## 9. Requirements coverage
+## 11. Requirements coverage
 
 | Story | Rules | Criteria | Test cases | Gaps |
 |---|---|---|---|---|
@@ -167,7 +180,7 @@ Statuses: Not run, Passed, Failed, Blocked. For a blocked test, record the reaso
 
 Check that the main scenario and meaningful branches of every story have acceptance criteria. Give each criterion a test or an explicit gap. Cite the story step or branch in criteria and tests when it helps identify the behavior being tested. Link only to existing IDs and leave blockers visible even when the coverage table looks complete.
 
-## 10. Player experience validation
+## 12. Player experience validation
 
 - **Playtest question:** [what you want to learn about player understanding or behavior].
 - **Scenario and audience:** [test conditions].
@@ -176,7 +189,7 @@ Check that the main scenario and meaningful branches of every story have accepta
 
 Keep **Works → Clear → Polished** distinct. Functional tests don't show whether the system is engaging or achieves the intended effect. Long-term impact may need to be tested after the implementation is ready.
 
-## 11. Open questions
+## 13. Open questions
 
 | ID | Question | What it blocks | Owner / resolution |
 |---|---|---|---|
@@ -184,10 +197,12 @@ Keep **Works → Clear → Polished** distinct. Functional tests don't show whet
 
 **Readiness:** [what's defined, what still blocks implementation or acceptance, and the design decision].
 
-## 12. Change history
+## 14. Change history
 
 | Version | Date | What changed | Why | Where to look and what to recheck | Status |
 | --- | --- | --- | --- | --- | --- |
 | [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
 
 Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.
+
+After a substantive change, review its impact across the document and all relevant roles. Update only affected material, bump the version, and log the change. Verify that links land in the format the team actually reads. Prepare a summary and share it only if authorized, following the [change handoff workflow](../references/document-history.md#change-handoff).

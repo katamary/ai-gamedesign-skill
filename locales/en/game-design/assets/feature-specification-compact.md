@@ -1,6 +1,8 @@
 # [Feature or system name]
 
-A compact working spec for one feature, mechanic, or small system. Replace bracketed prompts with the details of the feature. Label agreed rules, proposals, and provisional settings separately. For complex dependencies, many related stories, or a separate QA run log, use the [full template](system-specification-template.md).
+**At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
+
+A compact working spec for one feature, mechanic, or small system. Replace bracketed prompts with the details of the feature. Keep agreed rules and agreed provisional settings in the working spec. Put proposals and undecided details in Open questions. For complex dependencies, many related stories, or a separate QA run log, use the [full template](system-specification-template.md).
 
 ## System overview
 
@@ -16,17 +18,9 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 [What gameplay problem does the system help the player solve? What action or decision should it make meaningful?]  
 **Scope:** [what belongs to the feature and what remains in related systems].
 
-## 2. Rules and states
+## 2. Player scenarios
 
-Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters; link unknowns to an open question. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
-
-| ID | Condition or event | Rule and state transition | Status / source |
-| --- | --- | --- | --- |
-| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] | [Approved / proposed / open question ID] |
-
-**States:** [states of key entities and allowed transitions]. Link to rules owned by other systems instead of duplicating them.
-
-## 3. User stories
+**Write one scenario per player goal.** Start with the initial state, number the steps (player action, system response, and feedback when needed), and state the outcome. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
 
 ### SYS-US-01. [Name the player need]
 
@@ -45,15 +39,36 @@ Give frequently cited rules a stable ID-based anchor and a descriptive heading. 
 **End state:** [what changes on success and what stays the same in a meaningful rejection case].  
 **Links:** SYS-R-01, SYS-AC-01. Repeat this block for each distinct player need.
 
+## 3. Rules and states
+
+Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters; link unknowns to an open question. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
+
+| ID | Condition or event | Rule and state transition | Status / source |
+| --- | --- | --- | --- |
+| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] | [approved / Q ID] |
+
+**States:** [states of key entities and allowed transitions]. Link to rules owned by other systems instead of duplicating them.
+
 ## 4. Settings and math model
 
 | ID / variable | Parameter and effect | Type / units | Value | Status | Constraints | Where to configure / links |
 | --- | --- | --- | --- | --- | --- | --- |
-| SYS-P-01 / [name] | [what it affects] | [type and unit] | [e.g. 2 crossings / not set] | [agreed / proposed / provisional / TBD] | [range or condition] | [setting owner, rule, and criterion] |
+| SYS-P-01 / [name] | [what it affects] | [type and unit] | [e.g. 2 crossings / Q ID] | [agreed / agreed provisional / Q ID] | [range or condition] | [setting owner, rule, and criterion] |
 
 If the mechanic calculates a resource amount or another value, state the calculation, when it applies, and the expected behavior if the action is rejected. Label example numbers as test data. If there are no settings or calculations, mark them as not applicable.
 
-## 5. Acceptance criteria and linked tests
+
+## 5. Interface and content
+
+[State and rule link → what the player needs to know or do → interface feedback → required copy, art, animation, effects, or sound. Include only needed assets and states; link to a separate asset list when useful.]
+
+## 6. Analytics and telemetry
+
+[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; put undecided items in Open questions.]
+
+Omit analytics when it is out of scope. If it is needed but not yet agreed, record the blocker in Open questions.
+
+## 7. Acceptance criteria and linked tests
 
 | Criterion | Story / step / branch | Given → When → observable outcome | Test case |
 | --- | --- | --- | --- |
@@ -61,7 +76,7 @@ If the mechanic calculates a resource amount or another value, state the calcula
 
 Cover a common scenario and a meaningful rejection or edge case. An unrun test hasn't passed; confirming technical behavior doesn't establish that the rule is clear or that the experience works as intended.
 
-## 6. Open questions blocking the spec
+## 8. Open questions
 
 | ID | Decision needed | What it blocks |
 | --- | --- | --- |
@@ -69,10 +84,12 @@ Cover a common scenario and a meaningful rejection or edge case. An unrun test h
 
 **Readiness:** [what's specified and what still needs agreement or verification].
 
-## 7. Change history
+## 9. Change history
 
 | Version | Date | What changed | Why | Where to look and what to recheck | Status |
 | --- | --- | --- | --- | --- | --- |
 | [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
 
 Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.
+
+After a substantive change, review its impact across the document and all relevant roles. Update only affected material, bump the version, and log the change. Verify that links land in the format the team actually reads. Prepare a summary and share it only if authorized, following the [change handoff workflow](../references/document-history.md#change-handoff).

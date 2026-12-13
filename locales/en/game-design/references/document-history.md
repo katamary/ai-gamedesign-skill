@@ -33,3 +33,15 @@ Link to sections, rule or test IDs, or the decision record. The version in the h
 ## How to show the history
 
 On request, show the current version and entries for the relevant date range, version, or section. Start a brief summary with the latest changes: version, date, what changed, and why. If asked what changed between versions, compare the available entries and consult saved versions of the document when needed. Separate verified history from gaps. Viewing the history doesn't modify the document.
+
+
+<a name="change-handoff"></a>
+
+## Handing a change to the team
+
+1. Compare against the current version. Give an independent new rule a stable ID; keep the existing ID when clarifying a rule. Change the rule in one authoritative place. Remove a resolved question from the active list and use the history entry to link it to the resulting rule.
+2. Review every section and relevant role, but edit only what changed. Check scenarios and exceptions, functional requirements and dependencies, QA criteria, UI and content, analytics metrics and events, and the readiness or blockers the project manager needs. Keep document approval, implementation, and test results separate.
+3. Bump the version and date. Record the before and after, why it changed, exact links, who needs to act, and what to retest. Try at least one natural-language query without the ID and check that the link lands in the intended viewer. Don’t clutter the working spec with “NEW” markers.
+4. Draft a notice with the version and status, what changed, who is affected and what they need to do, and exact links. Use the agreed team channel for the shared summary and direct messages only for people who need to act. Flag work-blocking changes for immediate notice. Without approval to distribute it, show the draft; don’t send it or assign work.
+
+For a daily digest, compare the last processed version with the current one and read only changed sections and necessary dependencies. Don’t present drafts as approved decisions or report typos and already communicated changes. If nothing meaningful changed, don’t send a message. Ask the author to verify unclear effects rather than inventing them.
