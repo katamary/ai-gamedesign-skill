@@ -23,6 +23,33 @@ Read the current project material and the user's latest clarifications first. Pr
 - Separate design requirements from implementation. Cover architecture, classes, and engine nodes only when necessary or requested; otherwise link to technical documentation.
 - For a change, record the reason, status, and affected documents. Don't rewrite unrelated sections or claim the code or balance values are in sync unless you've checked.
 
+<a name="document-clarity"></a>
+
+## Clear, readable documentation
+
+Write so that a colleague who wasn't part of the discussion can understand the system and explain its behavior unambiguously. Follow these rules when creating or updating any GDD document.
+
+- **Start with the big picture.** Explain what the player does and why, then describe how the system works before going into detail.
+- **One complete thought per paragraph.** Keep independent rules separate. Use headings that tell readers what each section covers.
+- **Follow the logic of events.** Describe the condition, action, and outcome in that order. In player scenarios, list the steps in the order the player takes them and link exceptions to the relevant steps.
+- **Name the actor.** The player selects a contract, the system creates a record, and the interface shows the result. Use specific verbs and name the object of each action.
+- **One term, one meaning.** Don't vary approved entity names for stylistic variety. Use the existing glossary rather than coining new terms.
+- **Write natural, plain language.** Avoid bureaucratic phrasing, cumbersome sentences, unnecessary jargon, filler, and repetition. Keep necessary technical terms.
+- **Don't sacrifice precision for brevity.** Preserve conditions, exceptions, values, links, and the meaning of agreed rules. Copy editing isn't a design revision.
+
+Example (assume this rule is agreed):
+
+- Unclear: “Upon the player's execution of the contract acceptance action, the corresponding record is generated with the progress parameter initialized.”
+- Clear: “When the player accepts a contract, the system adds it to the journal. Contract progress starts at zero.”
+
+### Review before delivering a document
+
+1. **Meaning.** Is the thought complete? Check conditions and outcomes against the authoritative sources. Are any requirements missing, conflicting, or unapproved? Put unresolved items in Open Questions rather than inventing answers.
+2. **Structure.** Is the purpose of each section clear? Does the text move from the big picture to detail, with events and actions in logical order? Reorganize or split a section if the point gets lost.
+3. **Language.** Read the text as a person would. Simplify cumbersome sentences and remove unnecessary words. Compare the revision with the source to ensure it preserves the meaning, conditions, and exceptions.
+
+Check the result from the perspective of a colleague who wasn't part of the discussion. Take one or two realistic questions from a developer, tester, or another intended reader: who does what, under which conditions, and with what outcome? Make sure each answer is unambiguous and can be found in the document or via a precise link, without relying on the earlier conversation. If an approved decision is missing, point to the open question instead of making an assumption. For a narrow edit, review the changed blocks and affected sections rather than rewriting the entire GDD.
+
 ## Read only what the task needs
 
 Use one working document for people and agents alike. A person can read it in order; an agent should be able to answer from the relevant section and its direct links.

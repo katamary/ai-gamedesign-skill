@@ -59,6 +59,8 @@ In a review, state the last stage verified and what prevents the next one. If al
 
 **Keep process notes out of the design.** In GDDs, specifications, and narrative documents, describe the mechanic, system, or story without commentary on the work in progress. Collect pending decisions, unknown conditions, and outstanding checks as separate items in a single **Open Questions** section. Do not repeat them throughout the document; cross-reference an item briefly when it affects a rule or dependency. Keep readiness criteria separate from test progress.
 
+**Check the clarity of the text.** Before delivering a new or revised GDD, review meaning, structure, and language using the [clarity and readability guide](references/gdd-documentation.md#document-clarity). Do not change agreed rules during copy editing.
+
 **Make the answer easy to find.** Before calling a GDD or spec ready, check that a colleague can find the relevant decision without knowing its ID or reading the whole document. Follow the [findability check](references/gdd-documentation.md#write-for-search).
 
 - [One-pager](references/one-pager.md): the essence and key facts of the game on one page, for people first.
