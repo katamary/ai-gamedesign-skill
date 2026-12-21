@@ -2,7 +2,7 @@
 
 **At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
 
-A compact working spec for one feature, mechanic, or small system. Replace bracketed prompts with the details of the feature. Keep agreed rules and agreed provisional settings in the working spec. Put proposals and undecided details in Open questions. For complex dependencies, many related stories, or a separate QA run log, use the [full template](system-specification-template.md).
+A compact working spec for one feature, mechanic, or small system. Replace bracketed prompts with the details of the feature. Working sections contain only approved facts, rules, and explicitly approved temporary settings, even in a draft. Never put AI suggestions, alternatives, or unapproved values there, even with a Proposal label. Put them only in Open Questions; use a Q reference elsewhere when needed. After approval, update all affected sections, close the question, and log the change. For complex dependencies, many related stories, or a separate QA run log, use the [full template](system-specification-template.md).
 
 ## System overview
 
@@ -45,7 +45,7 @@ Give frequently cited rules a stable ID-based anchor and a descriptive heading. 
 
 | ID | Condition or event | Rule and state transition | Status / source |
 | --- | --- | --- | --- |
-| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] | [approved / Q ID] |
+| SYS-R-01 | [when and under what conditions] | [what changes and what stays the same] | [approval source] |
 
 **States:** [states of key entities and allowed transitions]. Link to rules owned by other systems instead of duplicating them.
 
@@ -53,7 +53,7 @@ Give frequently cited rules a stable ID-based anchor and a descriptive heading. 
 
 | ID / variable | Parameter and effect | Type / units | Value | Status | Constraints | Where to configure / links |
 | --- | --- | --- | --- | --- | --- | --- |
-| SYS-P-01 / [name] | [what it affects] | [type and unit] | [e.g. 2 crossings / Q ID] | [agreed / agreed provisional / Q ID] | [range or condition] | [setting owner, rule, and criterion] |
+| SYS-P-01 / [name] | [what it affects] | [type and unit] | [approved value / Q ID] | [approved / explicitly approved for prototype / Q ID] | [range or condition] | [setting owner, rule, and criterion] |
 
 If the mechanic calculates a resource amount or another value, state the calculation, when it applies, and the expected behavior if the action is rejected. Label example numbers as test data. If there are no settings or calculations, mark them as not applicable.
 

@@ -2,7 +2,7 @@
 
 **At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
 
-> Replace the bracketed prompts. Describe undecided details only in Open questions. In the relevant section, link to the Q ID. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
+> Replace the bracketed prompts. Working sections contain only approved facts and decisions, including explicitly approved temporary settings, even in a draft. Never include AI proposals, alternatives, or unapproved values there, even with labels. Put them exclusively in Open Questions; in the related section, include only a Q ID reference when needed. Once approved, update every affected section, close the question, and log the change. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
 
 ## 1. System overview
 
@@ -81,7 +81,7 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 Keep the rule ID stable across renames and translations. Link directly to this section; in Markdown with explicit anchors, use `#sys-r-01`. When referencing another document, include the ID and point to the exact section. Don't redefine terms from the [glossary](../references/glossary.md).
 
-- **Status:** [approved / Q ID].
+- **Status:** [approval source].
 - **Condition and action:** [what happens and under what circumstances].
 - **Outcome:** [what changes and what important state stays the same].
 - **Feedback:** [what the player sees, hears, or feels; link to UI or audio requirements if available].
@@ -89,13 +89,13 @@ Keep the rule ID stable across renames and translations. Link directly to this s
 
 ## 5. Settings and math model
 
-**Balance status:** [provisional / approved; version and source link].
+**Balance status:** [approved / explicitly approved temporary settings; version, scope and source link].
 
 | ID / variable | Parameter and effect | Data type | Units | Default | Range / constraints | Status / source |
 |---|---|---|---|---|---|---|
-| SYS-P-01 / [name] | [what it controls and how it affects play or balance] | [float / integer / boolean / curve / other] | [units or not applicable] | [value or TBD] | [limits and allowed range] | [decision / Q] |
+| SYS-P-01 / [name] | [what it controls and how it affects play or balance] | [float / integer / boolean / curve / other] | [units or not applicable] | [approved value or Q ID] | [limits and allowed range] | [decision / Q] |
 
-**Designer access to settings:** [where each parameter is edited: table, profile, asset, inspector, or panel; global or per instance; when changes take effect]. If the configuration surface hasn't been built, mark it as proposed. Keep data types and units separate.
+**Designer access to settings:** [where each parameter is edited: table, profile, asset, inspector, or panel; global or per instance; when changes take effect]. Describe the approved configuration surface even if it has not yet been built; put undecided approaches in Open Questions. Keep data types and units separate.
 
 **Parameter dependencies:** [dependencies, shared sources in other systems, combination limits, and, for curves, the meaning of the axes and where the curve applies].
 
