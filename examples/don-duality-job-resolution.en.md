@@ -9,7 +9,7 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.10.
+- **Document version:** 0.1.11.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
 - **Audience:** game design, development, QA.
@@ -275,13 +275,9 @@ The player clicks D on the right. D fills the vacant slot, C remains available. 
 
 ### Receiving the outcome and reward ([DD-US-04](#dd-us-04))
 
-**Job result.** For the big job, a roll of 10 succeeds and credits 17; a roll of 9 fails and pays zero.
+**Job result.** Small A has succeeded, so the currency counter is 5. The same result window for Small B shows the outcome and the reward: on a roll of 5 the player gains 5 and the counter becomes 10; on a roll of 4 the reward is zero and the counter remains 5.
 
-![Big job success and failure](assets/ui/job-result.en.svg)
-
-**Updating the currency counter.** Success on the first small job increases the counter from 0 to 5. Success on the second adds another 5; failure leaves the counter at 5.
-
-![Currency counter updates after two jobs](assets/ui/currency-counter.en.svg)
+![Two states of the same job result window: success and failure](assets/ui/job-result.en.svg)
 
 ## 6. Acceptance criteria and linked tests
 
@@ -330,3 +326,4 @@ The player clicks D on the right. D fills the vacant slot, C remains available. 
 | 0.1.8 | 2026-12-28 | Narrowed the system scope to job rewards and updating the currency counter. Updated the relevant scenario, rules, math model, criteria, and sketches. | Separate distinct game systems | [DD-US-04](#dd-us-04), [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05), sections 4–6 |
 | 0.1.9 | 2026-12-28 | Refined the incomplete-crew sketch to show the selected job and list of available crew members. | Make crew assignment clearer | Section 5, [DD-US-02](#dd-us-02) |
 | 0.1.10 | 2026-12-28 | Specified assignment and replacement using the same crew interface; illustrated the vacant and filled slot states and updated acceptance criteria. | One crew assignment interface | [DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02), section 5, [DD-AC-11](#dd-ac-11)–12 |
+| 0.1.11 | 2026-12-28 | Consolidated the success and failure states of a single job result window; moved explanatory captions outside the roll-order and die-roll panels. | Show only player-visible information in the interface | Section 5 |

@@ -2,7 +2,7 @@
   "width": 1108,
   "height": 310,
   "title": "Job result",
-  "description": "Big job: rolling 10 succeeds and pays 17; rolling 9 fails and pays zero.",
+  "description": "After Small A succeeds, currency is 5. The same result window for Small B shows success on 5 with reward 5 and total 10, or failure on 4 with reward 0 and total 5.",
   "elements": [
     {
       "type": "panel",
@@ -15,7 +15,7 @@
       "type": "text",
       "x": 46,
       "y": 35,
-      "text": "Big job",
+      "text": "Small B",
       "size": 20,
       "bold": true
     },
@@ -23,7 +23,7 @@
       "type": "text",
       "x": 46,
       "y": 72,
-      "text": "Failure: 1–9  ·  Success: 10–20",
+      "text": "Failure: 1–4  ·  Success: 5–20",
       "size": 16,
       "bold": false
     },
@@ -33,7 +33,7 @@
       "y": 110,
       "w": 120,
       "h": 112,
-      "label": "10",
+      "label": "5",
       "detail": "Rolled",
       "state": "default",
       "size": 30
@@ -44,7 +44,7 @@
       "y": 110,
       "w": 314,
       "h": 54,
-      "label": "Success: +17",
+      "label": "Success",
       "state": "selected",
       "size": 19
     },
@@ -52,7 +52,7 @@
       "type": "text",
       "x": 184,
       "y": 184,
-      "text": "Payout: 17",
+      "text": "Payout: 5",
       "size": 19,
       "bold": true
     },
@@ -67,7 +67,7 @@
       "type": "text",
       "x": 46,
       "y": 250,
-      "text": "Currency: 17",
+      "text": "Currency: 10",
       "size": 16,
       "bold": true
     },
@@ -82,7 +82,7 @@
       "type": "text",
       "x": 608,
       "y": 35,
-      "text": "Big job",
+      "text": "Small B",
       "size": 20,
       "bold": true
     },
@@ -90,7 +90,7 @@
       "type": "text",
       "x": 608,
       "y": 72,
-      "text": "Failure: 1–9  ·  Success: 10–20",
+      "text": "Failure: 1–4  ·  Success: 5–20",
       "size": 16,
       "bold": false
     },
@@ -100,7 +100,7 @@
       "y": 110,
       "w": 120,
       "h": 112,
-      "label": "9",
+      "label": "4",
       "detail": "Rolled",
       "state": "default",
       "size": 30
@@ -111,7 +111,7 @@
       "y": 110,
       "w": 314,
       "h": 54,
-      "label": "Failure: +0",
+      "label": "Failure",
       "state": "warning",
       "size": 19
     },
@@ -134,7 +134,7 @@
       "type": "text",
       "x": 608,
       "y": 250,
-      "text": "Currency: 0",
+      "text": "Currency: 5",
       "size": 16,
       "bold": true
     }

@@ -1,6 +1,6 @@
 {
   "width": 1108,
-  "height": 355,
+  "height": 374,
   "title": "Rolling the die",
   "description": "Before a roll the die is in the tray; after an accepted throw it is moving and repeat input is unavailable. A canceled gesture resets the die.",
   "elements": [
@@ -15,7 +15,7 @@
       "type": "text",
       "x": 46,
       "y": 35,
-      "text": "Waiting for roll",
+      "text": "Roll the die",
       "size": 20,
       "bold": true
     },
@@ -82,7 +82,7 @@
       "type": "text",
       "x": 608,
       "y": 35,
-      "text": "Die in motion",
+      "text": "Roll the die",
       "size": 20,
       "bold": true
     },
@@ -129,13 +129,6 @@
       "size": 15
     },
     {
-      "type": "arrow",
-      "x": 770,
-      "y": 238,
-      "x2": 903,
-      "y2": 194
-    },
-    {
       "type": "button",
       "x": 608,
       "y": 276,
@@ -144,6 +137,22 @@
       "label": "Roll die",
       "state": "disabled",
       "size": 15
+    },
+    {
+      "type": "text",
+      "x": 28,
+      "y": 336,
+      "text": "Before the roll",
+      "size": 15,
+      "tone": "muted"
+    },
+    {
+      "type": "text",
+      "x": 590,
+      "y": 336,
+      "text": "During the roll",
+      "size": 15,
+      "tone": "muted"
     }
   ]
 }
