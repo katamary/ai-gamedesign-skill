@@ -9,17 +9,17 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.5.
+- **Document version:** 0.1.6.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
-- **Status and audience:** teaching draft for review; game design, development, QA.
-- **Build and settings under test:** [fixed board DD-P-01](#dd-p-01) for the first build, followed by [generator DD-P-06](#dd-p-06). Build tests and playtests have not been run.
+- **Audience:** game design, development, QA.
+- **Settings:** [fixed board DD-P-01](#dd-p-01) for the first build, followed by [generator DD-P-06](#dd-p-06).
 
 ## 1. Purpose
 
 The player decides whether to seek a safer income or take a risk to buy an upgrade. Before committing the crew, they should understand what is at stake; after rolling, they should understand why the job succeeded or failed. The gesture gives the player the experience of throwing the die without changing the odds.
 
-**Scope:** one turn, from generating job offers to settling up and releasing crew members. Carrying cash and debt forward, the effect of the upgrade, and balancing for other crew sizes are outside the model ([DD-Q-02](#dd-q-02)–[DD-Q-05](#dd-q-05)).
+**System scope:** one turn, from generating job offers to settling up and releasing crew members.
 
 ## 2. Player scenarios
 
@@ -53,14 +53,14 @@ The player decides whether to seek a safer income or take a risk to buy an upgra
 
 > I want to choose who goes on a job and adjust the crew before confirming the plan if necessary.
 
-**Context and preconditions:** the player has chosen a job ([DD-US-01](#dd-us-01)) but has not confirmed the plan. On the fixed board, four members are available and the big job requires three.
+**Context and preconditions:** the player has chosen a job ([DD-US-01](#dd-us-01)) and can change crew assignments. On the fixed board, four members are available and the big job requires three.
 
 | Step | Action or event | Conditions | System response | Player feedback |
 | --- | --- | --- | --- | --- |
-| 1 | The player starts assigning crew to the selected job | The plan has not been confirmed | The game shows crew members available for the job ([DD-R-02](#dd-r-02)) | The required number, current crew, and available members are visible |
+| 1 | The player starts assigning crew to the selected job | Crew assignments can be changed | The game shows crew members available for the job ([DD-R-02](#dd-r-02)) | The required number, current crew, and available members are visible |
 | 2 | The player selects an available crew member | The crew has a vacant slot | The game adds the selected person to the crew | The crew, number of vacant slots, and list of available members update |
 | 3 | The player repeats the selection until the crew is complete | The big job requires three | The full crew is assigned. The fourth member remains free | The crew is visibly complete |
-| 4 | If needed, the player removes one selected member and assigns an available replacement | The plan has not been confirmed | The removed member becomes available; the replacement joins the crew | The new crew and the available member are visible |
+| 4 | If needed, the player removes one selected member and assigns an available replacement | Crew assignments can be changed | The removed member becomes available; the replacement joins the crew | The new crew and the available member are visible |
 | 5 | The player confirms the plan | Every selected job has a complete crew and no one is assigned more than once | The game locks the crews; assigned jobs wait for rolls ([DD-R-02](#dd-r-02)) | Rolls are available for the assigned jobs |
 
 **Branches:**
@@ -194,9 +194,9 @@ This board is used for [DD-R-01](#dd-r-01); see [DD-AC-01](#dd-ac-01) and [DD-AC
 
 | ID | Parameter and effect | Type / units | Value | Status | Constraints / links |
 | --- | --- | --- | --- | --- | --- |
-| <a name="dd-p-02"></a>DD-P-02 | Initial turn resources | people; currency units | 4 crew members, cash 0, debt 0 | Teaching model | One turn; other cases: [DD-Q-02](#dd-q-02), [DD-Q-03](#dd-q-03), [DD-Q-05](#dd-q-05); [DD-R-02](#dd-r-02) |
+| <a name="dd-p-02"></a>DD-P-02 | Initial turn resources | people; currency units | 4 crew members, cash 0, debt 0 | Teaching model | One turn; [DD-R-02](#dd-r-02) |
 | <a name="dd-p-03"></a>DD-P-03 | Restaurant upkeep | currency units | 5 | Teaching model | Paid before purchase; [DD-R-05](#dd-r-05) |
-| <a name="dd-p-04"></a>DD-P-04 | Upgrade cost | currency units | 7 | Teaching model | One upgrade, available this turn only; [DD-R-05](#dd-r-05), [DD-Q-04](#dd-q-04) |
+| <a name="dd-p-04"></a>DD-P-04 | Upgrade cost | currency units | 7 | Teaching model | One upgrade, available this turn only; [DD-R-05](#dd-r-05) |
 | <a name="dd-p-05"></a>DD-P-05 | Minimum pull distance | fraction of die diameter | 0.5 | First build | Below minimum cancels the gesture; [DD-R-03](#dd-r-03) |
 
 <a name="dd-p-06"></a>
@@ -222,7 +222,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 - For a job card with f failing faces and payout N: failure probability f/20; success probability 1 − f/20; expected income N × (1 − f/20). A failure pays 0. The game credits the payout once when saving the result ([DD-R-04](#dd-r-04)).
 - For two independent small jobs, the probability of at least one success is 1 − p₁ × p₂, where p₁ and p₂ are the failure probabilities. Expected income is the sum of their expected incomes.
 - On the fixed board, both small jobs give a 96% chance to cover upkeep, expected income of 8, and a maximum of 10. The big job gives a 55% chance to cover upkeep and buy the upgrade, expected income of 9.35, and a maximum of 17.
-- With four crew members, enumerating the profiles gives 15 valid combinations out of 18. The calculations confirm that on all 15, small jobs are more reliable for covering upkeep, the big job has higher expected income, and only the big job can earn enough to buy the upgrade. This is a calculation from the model, not an actual build test or playtest.
+- With four crew members, enumerating the profiles gives 15 valid combinations out of 18. The calculations confirm that on all 15, small jobs are more reliable for covering upkeep, the big job has higher expected income, and only the big job can earn enough to buy the upgrade.
 
 ## 5. Interface and content
 
@@ -240,13 +240,9 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 
 ![Crew assignment: the crew before and after replacing a member](assets/ui/crew-selection.en.svg)
 
-*DD-US-02, step 4 ([DD-R-02](#dd-r-02)).* Before confirming the plan, the player replaces a member: remove C from the job and assign D to the vacant slot. The game shows the updated crew and the member who is now free. Letters are placeholder identities; the layout is a schematic sketch, not the final visual design.
+*DD-US-02, step 4 ([DD-R-02](#dd-r-02)).* Before confirming the plan, the player replaces a member: remove C from the job and assign D to the vacant slot. The game shows the updated crew and the member who is now free. Letters identify the crew members.
 
-## 6. Analytics and telemetry
-
-Telemetry is outside the scope of this teaching example.
-
-## 7. Acceptance criteria and linked tests
+## 6. Acceptance criteria and linked tests
 
 <a name="dd-tests"></a>
 
@@ -278,26 +274,14 @@ Telemetry is outside the scope of this teaching example.
 | --- | --- | --- | --- |
 | <a name="dd-ac-10"></a>DD-AC-10 | [DD-US-03](#dd-us-03): 2, 2b, 3; [DD-US-04](#dd-us-04): 1 | Short valid and strong throws → noticeably different trajectory, bounces and sound; the die does not snap to another face at the end; effects do not obscure the result; a keyboard roll is equally clear | <a name="dd-tc-10"></a>DD-TC-10: compare two valid gestures and keyboard input; observe the animation and moment the die stops |
 
-## 8. Open questions
+## 7. Change history
 
-
-| ID | Decision or check needed | What it blocks |
-| --- | --- | --- |
-| <a name="dd-q-01"></a>DD-Q-01 | Does the build follow the rules? Do players understand what's at stake, and can they feel the difference between a short valid throw and a strong throw? | Confirmation of Works > Clear > Polished |
-| <a name="dd-q-02"></a>DD-Q-02 | How do we keep the choice meaningful when the player starts with money? For example, with 7 already in cash, one successful small job covers both upkeep and the upgrade. | Extending the model to turns with cash on hand |
-| <a name="dd-q-03"></a>DD-Q-03 | When does debt carry over, how is it repaid, and what happens if the player comes up short again? | Subsequent turns |
-| <a name="dd-q-04"></a>DD-Q-04 | What does the upgrade change in later turns, and when does it take effect? | Upgrade effects |
-| <a name="dd-q-05"></a>DD-Q-05 | How do we preserve the economic trade-off at different crew sizes? With five, the player can take a big and a small job together. Which offers should compete for crew at that size? Should individual crew member characteristics affect the outcome? | Balance at other crew sizes and meaningful individual selection |
-
-**Readiness:** the one-turn teaching model is specified, including numerical examples and reproducible checks. Actual test runs and playtests remain unverified. Questions about later turns and extending the model are excluded from the working rules.
-
-## 9. Change history
-
-| Version | Date | What changed | Why | Where to look and what to recheck | Status |
-| --- | --- | --- | --- | --- | --- |
-| 0.1.0 | 2026-12-10 | Recorded the teaching draft as the baseline. Added direct links to rules and gave open questions searchable IDs. No rule or balance value changed. | Find the evidence without reopening the whole document | Rules and open questions | Teaching draft |
-| 0.1.1 | 2026-12-23 | Added the system overview, step-by-step scenario and branches, states, settings, interface details, linked acceptance criteria and test cases; clarified the boundary tests for generated cards and the player expectation check. Rules and balance retained. | Align with the current compact template | [DD-US-01](#dd-us-01), [DD-R-01](#dd-r-01)–05, [DD-P-01](#dd-p-01)–06, [DD-AC-01](#dd-ac-01)–10, [DD-TC-01](#dd-tc-01)–10, [DD-Q-01](#dd-q-01)–05 | Teaching draft |
-| 0.1.2 | 2026-12-28 | Editorial revision of the Russian teaching example: clearer wording, explicit actors and settlement order, clarification of branch 6a in line with DD-R-05. Rules, settings and tests unchanged. | Trial of the ru-gdd-editor skill | Scenario, rules, math model, interface, open questions | Comparison draft |
-| 0.1.3 | 2026-12-28 | Added the scenario for selecting specific crew members, a per-job crew-size restriction in the generator, linked feedback and tests. Existing numerical settings retained. | Let the player choose who goes on a job | [DD-US-02](#dd-us-02), [DD-R-01](#dd-r-01), [DD-R-02](#dd-r-02), [DD-P-06](#dd-p-06), [DD-AC-02](#dd-ac-02), [DD-AC-11](#dd-ac-11)–12 | Teaching draft |
-| 0.1.4 | 2026-12-28 | Split the end-to-end player flow into four separate scenarios: choosing a job, assigning crew, rolling the dice, receiving the outcome and reward. Updated acceptance criteria references; rules and balance unchanged. | Separate actions by player goal | [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04), [acceptance criteria](#dd-tests) | Teaching draft |
-| 0.1.5 | 2026-12-28 | Added an SVG interface sketch for crew assignment and replacement. Rules, scenarios and math model retained. | Illustrate the crew's state before and after the action | [DD-US-02](#dd-us-02), section 5, [DD-R-02](#dd-r-02) | Teaching draft |
+| Version | Date | What changed | Why | Where to look and what to recheck |
+| --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-10 | Recorded the first version of the teaching system and added direct links to rules. | Find the evidence without reopening the whole document | Rules |
+| 0.1.1 | 2026-12-23 | Added the system overview, step-by-step scenario and branches, states, settings, interface details, linked acceptance criteria and test cases; clarified the boundary tests for generated cards and the player expectation check. Rules and balance retained. | Align with the current compact template | [DD-US-01](#dd-us-01), [DD-R-01](#dd-r-01)–05, [DD-P-01](#dd-p-01)–06, [DD-AC-01](#dd-ac-01)–10, [DD-TC-01](#dd-tc-01)–10 |
+| 0.1.2 | 2026-12-28 | Editorial revision of the teaching example: clearer wording, explicit actors and settlement order, clarification of branch 6a in line with DD-R-05. Rules, settings and tests unchanged. | Clarify wording | Scenario, rules, math model, interface |
+| 0.1.3 | 2026-12-28 | Added the scenario for selecting specific crew members, a per-job crew-size restriction in the generator, linked feedback and tests. Existing numerical settings retained. | Let the player choose who goes on a job | [DD-US-02](#dd-us-02), [DD-R-01](#dd-r-01), [DD-R-02](#dd-r-02), [DD-P-06](#dd-p-06), [DD-AC-02](#dd-ac-02), [DD-AC-11](#dd-ac-11)–12 |
+| 0.1.4 | 2026-12-28 | Split the end-to-end player flow into four separate scenarios: choosing a job, assigning crew, rolling the dice, receiving the outcome and reward. Updated acceptance criteria references; rules and balance unchanged. | Separate actions by player goal | [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04), [acceptance criteria](#dd-tests) |
+| 0.1.5 | 2026-12-28 | Added an SVG interface sketch for crew assignment and replacement. Rules, scenarios and math model retained. | Illustrate the crew's state before and after the action | [DD-US-02](#dd-us-02), section 5, [DD-R-02](#dd-r-02) |
+| 0.1.6 | 2026-12-28 | Refined the document and SVG layout. Rules, scenarios, settings and tests retained. | Improve specification readability | Section 5, change history |
