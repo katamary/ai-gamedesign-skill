@@ -1,142 +1,166 @@
 {
   "width": 1108,
-  "height": 310,
+  "height": 340,
   "title": "Job result",
-  "description": "Before rolling for Small B, currency is 5. A roll of 5 succeeds and credits 5 for a total of 10; a roll of 4 fails and leaves the total at 5.",
+  "description": "Success: required roll 5–20, rolled 5; reward 5, currency 10. Defeat: required roll 5–20, rolled 4; reward 0, currency 5.",
   "elements": [
     {
       "type": "panel",
       "x": 28,
       "y": 20,
       "w": 490,
-      "h": 270
+      "h": 300
     },
     {
       "type": "text",
       "x": 46,
       "y": 35,
-      "text": "Small B",
-      "size": 20,
+      "text": "Reward: +5",
+      "size": 17,
       "bold": true
     },
     {
       "type": "text",
+      "x": 500,
+      "y": 35,
+      "text": "Currency: 10",
+      "size": 17,
+      "bold": true,
+      "align": "right"
+    },
+    {
+      "type": "panel",
       "x": 46,
-      "y": 72,
-      "text": "Failure: 1–4  ·  Success: 5–20",
-      "size": 16,
-      "bold": false
+      "y": 75,
+      "w": 454,
+      "h": 224
+    },
+    {
+      "type": "badge",
+      "x": 63,
+      "y": 92,
+      "w": 420,
+      "h": 60,
+      "label": "SUCCESS",
+      "state": "selected",
+      "size": 28
+    },
+    {
+      "type": "text",
+      "x": 168,
+      "y": 175,
+      "text": "Required",
+      "size": 17,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 378,
+      "y": 175,
+      "text": "Rolled",
+      "size": 17,
+      "bold": true,
+      "align": "center"
     },
     {
       "type": "card",
-      "x": 46,
-      "y": 110,
-      "w": 120,
-      "h": 112,
-      "label": "5",
-      "detail": "Rolled",
+      "x": 78,
+      "y": 203,
+      "w": 180,
+      "h": 75,
+      "label": "5–20",
       "state": "default",
       "size": 30
     },
     {
-      "type": "badge",
-      "x": 184,
-      "y": 110,
-      "w": 314,
-      "h": 54,
-      "label": "Success",
+      "type": "card",
+      "x": 288,
+      "y": 203,
+      "w": 180,
+      "h": 75,
+      "label": "5",
       "state": "selected",
-      "size": 19
-    },
-    {
-      "type": "text",
-      "x": 184,
-      "y": 184,
-      "text": "Payout: 5",
-      "size": 19,
-      "bold": true
-    },
-    {
-      "type": "divider",
-      "x": 46,
-      "y": 238,
-      "x2": 500,
-      "y2": 238
-    },
-    {
-      "type": "text",
-      "x": 46,
-      "y": 250,
-      "text": "Currency: 10",
-      "size": 16,
-      "bold": true
+      "size": 30
     },
     {
       "type": "panel",
       "x": 590,
       "y": 20,
       "w": 490,
-      "h": 270
+      "h": 300
     },
     {
       "type": "text",
       "x": 608,
       "y": 35,
-      "text": "Small B",
-      "size": 20,
+      "text": "Reward: 0",
+      "size": 17,
       "bold": true
     },
     {
       "type": "text",
+      "x": 1062,
+      "y": 35,
+      "text": "Currency: 5",
+      "size": 17,
+      "bold": true,
+      "align": "right"
+    },
+    {
+      "type": "panel",
       "x": 608,
-      "y": 72,
-      "text": "Failure: 1–4  ·  Success: 5–20",
-      "size": 16,
-      "bold": false
+      "y": 75,
+      "w": 454,
+      "h": 224
+    },
+    {
+      "type": "badge",
+      "x": 625,
+      "y": 92,
+      "w": 420,
+      "h": 60,
+      "label": "DEFEAT",
+      "state": "warning",
+      "size": 28
+    },
+    {
+      "type": "text",
+      "x": 730,
+      "y": 175,
+      "text": "Required",
+      "size": 17,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 940,
+      "y": 175,
+      "text": "Rolled",
+      "size": 17,
+      "bold": true,
+      "align": "center"
     },
     {
       "type": "card",
-      "x": 608,
-      "y": 110,
-      "w": 120,
-      "h": 112,
-      "label": "4",
-      "detail": "Rolled",
+      "x": 640,
+      "y": 203,
+      "w": 180,
+      "h": 75,
+      "label": "5–20",
       "state": "default",
       "size": 30
     },
     {
-      "type": "badge",
-      "x": 746,
-      "y": 110,
-      "w": 314,
-      "h": 54,
-      "label": "Failure",
+      "type": "card",
+      "x": 850,
+      "y": 203,
+      "w": 180,
+      "h": 75,
+      "label": "4",
       "state": "warning",
-      "size": 19
-    },
-    {
-      "type": "text",
-      "x": 746,
-      "y": 184,
-      "text": "Payout: 0",
-      "size": 19,
-      "bold": true
-    },
-    {
-      "type": "divider",
-      "x": 608,
-      "y": 238,
-      "x2": 1062,
-      "y2": 238
-    },
-    {
-      "type": "text",
-      "x": 608,
-      "y": 250,
-      "text": "Currency: 5",
-      "size": 16,
-      "bold": true
+      "size": 30
     }
   ]
 }

@@ -9,7 +9,7 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.12.
+- **Document version:** 0.1.13.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
 - **Audience:** game design, development, QA.
@@ -110,14 +110,14 @@ The player decides whether to seek a more reliable payout or take a risk for a l
 
 | Step | Action or event | Conditions | System response | Player feedback |
 | --- | --- | --- | --- | --- |
-| 1 | The player receives the job result | The roll outcome is saved | The game shows the result and the credited reward specified by the card ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | With a roll of 10 on the big job: roll 10, success, payout 17; the currency counter shows 17 |
+| 1 | The player receives the job result | The roll outcome is saved | The game opens the result window and shows the credited reward ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | Success; required 10–20, rolled 10; reward 17, currency counter 17 |
 | 2 | The selected job's result is shown | The job is resolved, or the player skipped jobs | The turn ends. Unselected jobs expire and crew members return. The currency counter retains its current value ([DD-R-05](#dd-r-05)) | The current currency counter and available crew members are visible |
 
 **Branches:**
 
 | Branch | Condition | Response and feedback | Continuation or exit |
 | --- | --- | --- | --- |
-| 1a | The big job rolls 9 | Roll 9, failure, payout 0. The currency counter does not change ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | Step 2 |
+| 1a | The big job rolls 9 | Defeat; required 10–20, rolled 9; reward 0. The currency counter does not change ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | Step 2 |
 | 2a | The player skipped the jobs | No rewards; the currency counter does not change ([DD-R-02](#dd-r-02)) | Turn ends |
 
 **End state:** the selected job's result has been shown. Its reward has been added to the currency counter. All crew members are available, and unselected jobs expire.
@@ -158,7 +158,7 @@ If the game closes before the save, the job still needs a roll. If it closes aft
 
 ### DD-R-05. Reward and turn end
 
-When the die stops, the game shows the face, success or failure, the amount credited, and the current value of the currency counter. The reward is credited once when the outcome is saved ([DD-R-04](#dd-r-04)); displaying the same result again does not change the counter.
+When the die stops, the game opens the result window. Its heading is **Success** or **Defeat**. The window shows the range of rolls required for success and the actual roll. The reward amount and current currency counter appear separately, outside the result window. The reward is credited once when the outcome is saved ([DD-R-04](#dd-r-04)); displaying the same result again does not change the counter.
 
 When the result of the selected job is shown or the player skips jobs, the turn ends. Unselected offers expire and all crew members return, regardless of the outcome. The currency counter retains its current value.
 
@@ -227,8 +227,8 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | Incomplete crew ([DD-R-02](#dd-r-02)) | Understand how many slots still need to be filled | Number of crew members still to assign; confirmation disabled |
 | Waiting for roll ([DD-R-03](#dd-r-03)) | Roll the die or use alternative input | Die, tray, **Roll die** control |
 | Accepted gesture / cancellation ([DD-R-03](#dd-r-03), [DD-R-04](#dd-r-04)) | Distinguish a roll from a canceled gesture | Trajectory and bounces; die returns to its starting position on cancellation |
-| Roll result ([DD-R-05](#dd-r-05)) | Understand why the job succeeded or failed | Die face, success/failure, payout |
-| Receiving rewards ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | Understand how much currency was credited and the resulting total | Reward amount, updated currency counter |
+| Roll result ([DD-R-05](#dd-r-05)) | Understand why the job succeeded or failed | Success or Defeat heading; required success range and actual roll |
+| Receiving rewards ([DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05)) | Understand how much currency was credited and the resulting total | Reward amount and updated currency counter outside the result window |
 
 ### Choosing a job ([DD-US-01](#dd-us-01))
 
@@ -262,7 +262,7 @@ The player clicks D on the right. D fills the vacant slot, C remains available. 
 
 ### Receiving the outcome and reward ([DD-US-04](#dd-us-04))
 
-**Job result.** Before rolling for the selected small job B, the currency counter is 5. The same result window shows the outcome and the reward: on a roll of 5 the player gains 5 and the counter becomes 10; on a roll of 4 the reward is zero and the counter remains 5.
+**Job result.** Before rolling for the selected small job B, the currency counter is 5. The result window highlights Success or Defeat, the required range of 5–20, and the actual roll. On a roll of 5 the player gains 5 and the counter becomes 10; on a roll of 4 the reward is zero and the counter remains 5.
 
 ![Two states of the same job result window: success and failure](assets/ui/job-result.en.svg)
 
@@ -281,7 +281,7 @@ The player clicks D on the right. D fills the vacant slot, C remains available. 
 | <a name="dd-ac-04"></a>DD-AC-04 | [DD-US-03](#dd-us-03): 2, 2a, 2b, 3; [DD-US-04](#dd-us-04): 1, 1a; [DD-R-03](#dd-r-03), [DD-R-04](#dd-r-04) | Invalid gesture → no roll; same injected test roll with different valid input methods → same outcome | <a name="dd-tc-04"></a>DD-TC-04: cancel, release outside the tray, pull below the minimum; verify that a pull exactly at the minimum is accepted; then on the fixed board inject 4/5 (small) and 9/10 (big), repeating with a short valid throw, strong throw, and keyboard roll |
 | <a name="dd-ac-05"></a>DD-AC-05 | [DD-US-03](#dd-us-03): 1–3; [DD-US-04](#dd-us-04): 1, 1a; [DD-R-04](#dd-r-04), [DD-P-06](#dd-p-06) | Generated card with f failing faces → f fails and pays 0; f+1 succeeds and pays the card's payout | <a name="dd-tc-05"></a>DD-TC-05: check each profile's boundaries; check each job individually in a new turn |
 | <a name="dd-ac-06"></a>DD-AC-06 | [DD-US-03](#dd-us-03): 2c, 3a, 3b; [DD-R-04](#dd-r-04) | Repeated input during animation cannot create another roll; closing before the save does not alter the currency counter; closing after the save restores the outcome without a duplicate credit | <a name="dd-tc-06"></a>DD-TC-06: repeat input; interrupt before the save and after the save before animation ends; compare outcome and currency counter |
-| <a name="dd-ac-07"></a>DD-AC-07 | [DD-US-01](#dd-us-01): 3b; [DD-US-04](#dd-us-04): 1, 1a, 2, 2a; [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05) | The currency counter increases by the reward for the selected job: starting at 0, the final value is 0, 5, or 17. For any initial value C, the final counter is C + R. Skipping jobs does not change the counter. At turn end all crew members are available | <a name="dd-tc-07"></a>DD-TC-07: check skipped jobs, big job rolls 9 and 10, success and failure on a small job in separate turns; repeat rewards with a nonzero starting counter; compare the currency counter and end state of the crew |
+| <a name="dd-ac-07"></a>DD-AC-07 | [DD-US-01](#dd-us-01): 3b; [DD-US-04](#dd-us-04): 1, 1a, 2, 2a; [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05) | The currency counter increases by the reward for the selected job: starting at 0, the final value is 0, 5, or 17. For any initial value C, the final counter is C + R. Skipping jobs does not change the counter. At turn end all crew members are available. The result window contains only the outcome heading, required success range, and actual roll; reward and currency are shown outside it | <a name="dd-tc-07"></a>DD-TC-07: check skipped jobs, big job rolls 9 and 10, success and failure on a small job in separate turns; repeat rewards with a nonzero starting counter; compare the currency counter and end state of the crew; inspect both result states and verify the required range, roll, status and separate reward/currency display |
 | <a name="dd-ac-11"></a>DD-AC-11 | [DD-US-02](#dd-us-02): 1–5, 2a, 2b, 3a, 4a; [DD-R-02](#dd-r-02) | On the same screen, clicking available and assigned members respectively fills and empties slots; lists and counts update. The player can select any three of four available members, replace one or remove all. At 2 of 3, confirmation is disabled. Excess or duplicate assignments are impossible; confirmation locks the crew | <a name="dd-tc-11"></a>DD-TC-11: assign A, B, C; click C on the left and check 2 of 3, C and D available, confirmation disabled; click D on the right and check 3 of 3, C available, confirmation enabled. Check that the screen and control positions stay the same. Check excess and duplicate assignment rejection. Remove all, check that the board reopens and all members are available; select a job, assign and confirm the crew again |
 
 **Clear.** Reaching the goal alone does not demonstrate that the player understands and can use the mechanic independently.
@@ -315,3 +315,4 @@ The player clicks D on the right. D fills the vacant slot, C remains available. 
 | 0.1.10 | 2026-12-28 | Specified assignment and replacement using the same crew interface; illustrated the vacant and filled slot states and updated acceptance criteria. | One crew assignment interface | [DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02), section 5, [DD-AC-11](#dd-ac-11)–12 |
 | 0.1.11 | 2026-12-28 | Consolidated the success and failure states of a single job result window; moved explanatory captions outside the roll-order and die-roll panels. | Show only player-visible information in the interface | Section 5 |
 | 0.1.12 | 2026-12-28 | Only one job may be completed per turn. Confirming the crew immediately opens the roll; the turn ends after the result. Removed the roll-order list, unreachable crew-shortage state and combined small-job payout cutoff. Updated the math model, sketches and tests. | Four player actions | Sections 1–6 |
+| 0.1.13 | 2026-12-28 | Refined the result window: prominent Success/Defeat heading, required roll and actual roll; reward and currency displayed separately. | Readability of the result | [DD-US-04](#dd-us-04), [DD-R-05](#dd-r-05), section 5, [DD-AC-07](#dd-ac-07) |
