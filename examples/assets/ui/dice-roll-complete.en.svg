@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="546" height="347" viewBox="0 0 546 347" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif"><title id="title">Completed roll</title><desc id="description">The die stops at 11. The roll control is replaced by View result. The result screen has not opened yet.</desc><defs><marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#607182"/></marker></defs><rect width="100%" height="100%" fill="#F5F7FA"/><rect x="28" y="20" width="490" height="307" rx="12" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/>
+<text x="46" y="52.2" font-size="20" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Roll the die</tspan></text>
+<text x="46" y="86.62" font-size="17" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Big job</tspan></text>
+<text x="46" y="114.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Failure: 1–10 (50%)  ·  Success: 11–20</tspan></text>
+<text x="46" y="140.9" font-size="15" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Payout on success: 8</tspan></text>
+<rect x="46" y="156" width="454" height="105" rx="12" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/>
+<rect x="351" y="167" width="80" height="48" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.4"/><text x="391" y="196.405" font-size="23" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="391" dy="0">11</tspan></text>
+<rect x="46" y="276" width="454" height="36" rx="7" fill="#334E68" stroke="#334E68" stroke-width="1.5"/><text x="273" y="297.525" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="273" dy="0">View result</tspan></text></svg>

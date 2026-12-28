@@ -1,0 +1,75 @@
+{
+  "width": 546,
+  "height": 347,
+  "title": "Completed roll",
+  "description": "The die stops at 11. The roll control is replaced by View result. The result screen has not opened yet.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 490,
+      "h": 307
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 35,
+      "text": "Roll the die",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 72,
+      "text": "Big job",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 102,
+      "text": "Failure: 1–10 (50%)  ·  Success: 11–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 128,
+      "text": "Payout on success: 8",
+      "size": 15,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 46,
+      "y": 156,
+      "w": 454,
+      "h": 105
+    },
+    {
+      "type": "card",
+      "x": 351,
+      "y": 167,
+      "w": 80,
+      "h": 48,
+      "label": "11",
+      "detail": "",
+      "state": "default",
+      "size": 23
+    },
+    {
+      "type": "button",
+      "x": 46,
+      "y": 276,
+      "w": 454,
+      "h": 36,
+      "label": "View result",
+      "state": "active",
+      "size": 15
+    }
+  ]
+}
