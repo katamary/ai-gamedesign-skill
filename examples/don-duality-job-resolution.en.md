@@ -9,7 +9,7 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.8.
+- **Document version:** 0.1.9.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
 - **Audience:** game design, development, QA.
@@ -228,7 +228,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | State / rule | What the player needs to understand or do | Feedback and asset |
 | --- | --- | --- |
 | Board, before assignment ([DD-R-01](#dd-r-01)) | Compare risk and possible income | Eligible job cards; crew requirement, payout, failure chance, roll ranges; currency counter |
-| Crew selection ([DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02)) | Select and replace specific crew members if needed | Crew list with availability and assignments, required and selected members for each job, number of vacant slots |
+| Crew selection ([DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02)) | Select and replace specific crew members if needed | Selected job's crew, required crew size, number of vacant slots; list of available crew members |
 | Invalid assignment ([DD-R-02](#dd-r-02)) | Understand why the plan cannot be confirmed | If crew are short, shows how many people are missing |
 | Waiting for roll ([DD-R-03](#dd-r-03)) | Roll the die or use alternative input | Die, tray, **Roll die** control; **Skip jobs** is available with an empty plan before rolling |
 | Accepted gesture / cancellation ([DD-R-03](#dd-r-03), [DD-R-04](#dd-r-04)) | Distinguish a roll from a canceled gesture | Trajectory and bounces; die returns to its starting position on cancellation |
@@ -255,7 +255,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 
 ![Crew before and after replacing a member](assets/ui/crew-selection.en.svg)
 
-**Invalid plan.** Attempting to take a big and a small job leaves one crew member missing. Plan confirmation is unavailable.
+**Incomplete crew.** Two of the three slots in the selected big job are occupied, and no crew members are available on the right. One more member is needed. Plan confirmation is unavailable.
 
 ![Incomplete crew and missing-member cue](assets/ui/crew-incomplete.en.svg)
 
@@ -324,3 +324,4 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | 0.1.6 | 2026-12-28 | Refined the document and SVG layout. Rules, scenarios, settings and tests retained. | Improve specification readability | Section 5, change history |
 | 0.1.7 | 2026-12-28 | Added interface sketches for all four player scenarios and their meaningful states. | Make the game system easier to understand | Section 5, [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04) |
 | 0.1.8 | 2026-12-28 | Narrowed the system scope to job rewards and updating the currency counter. Updated the relevant scenario, rules, math model, criteria, and sketches. | Separate distinct game systems | [DD-US-04](#dd-us-04), [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05), sections 4–6 |
+| 0.1.9 | 2026-12-28 | Refined the incomplete-crew sketch to show the selected job and list of available crew members. | Make crew assignment clearer | Section 5, [DD-US-02](#dd-us-02) |

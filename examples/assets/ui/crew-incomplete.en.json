@@ -1,8 +1,8 @@
 {
   "width": 1108,
-  "height": 320,
-  "title": "Incomplete crew",
-  "description": "Three members are assigned to the big job and one to the small job; none remain available, one more is needed.",
+  "height": 330,
+  "title": "Incomplete crew for the selected job",
+  "description": "The selected big job requires three members. Two are assigned, one slot is empty, no members are available, and plan confirmation is unavailable.",
   "elements": [
     {
       "type": "text",
@@ -13,25 +13,15 @@
       "bold": true
     },
     {
-      "type": "badge",
-      "x": 796,
-      "y": 12,
-      "w": 284,
-      "h": 34,
-      "label": "Available crew members: 0",
-      "state": "free",
-      "size": 15
-    },
-    {
       "type": "panel",
       "x": 28,
       "y": 62,
       "w": 490,
-      "h": 166
+      "h": 196
     },
     {
       "type": "text",
-      "x": 46,
+      "x": 48,
       "y": 76,
       "text": "Big job",
       "size": 19,
@@ -43,36 +33,22 @@
       "y": 70,
       "w": 172,
       "h": 32,
-      "label": "Assigned 3 of 3",
-      "state": "selected",
+      "label": "Assigned 2 of 3",
+      "state": "warning",
       "size": 14
     },
     {
-      "type": "slot",
-      "x": 46,
-      "y": 125,
-      "w": 137,
-      "h": 72,
-      "label": "Crew member A",
-      "detail": "Assigned",
-      "state": "selected",
-      "size": 13
+      "type": "text",
+      "x": 48,
+      "y": 119,
+      "text": "Crew",
+      "size": 16,
+      "bold": true
     },
     {
       "type": "slot",
-      "x": 197,
-      "y": 125,
-      "w": 137,
-      "h": 72,
-      "label": "Crew member B",
-      "detail": "Assigned",
-      "state": "selected",
-      "size": 13
-    },
-    {
-      "type": "slot",
-      "x": 348,
-      "y": 125,
+      "x": 48,
+      "y": 150,
       "w": 137,
       "h": 72,
       "label": "Crew member C",
@@ -81,58 +57,56 @@
       "size": 13
     },
     {
-      "type": "panel",
-      "x": 590,
-      "y": 62,
-      "w": 490,
-      "h": 166
-    },
-    {
-      "type": "text",
-      "x": 608,
-      "y": 76,
-      "text": "Small A",
-      "size": 19,
-      "bold": true
-    },
-    {
-      "type": "badge",
-      "x": 888,
-      "y": 70,
-      "w": 172,
-      "h": 32,
-      "label": "Assigned 1 of 2",
-      "state": "warning",
-      "size": 14
-    },
-    {
       "type": "slot",
-      "x": 608,
-      "y": 125,
-      "w": 214,
+      "x": 199,
+      "y": 150,
+      "w": 137,
       "h": 72,
       "label": "Crew member D",
       "detail": "Assigned",
       "state": "selected",
-      "size": 15
+      "size": 13
     },
     {
       "type": "slot",
-      "x": 836,
-      "y": 125,
-      "w": 224,
+      "x": 350,
+      "y": 150,
+      "w": 137,
       "h": 72,
       "label": "Empty slot",
       "detail": "",
       "state": "free",
-      "size": 15
+      "size": 14
+    },
+    {
+      "type": "panel",
+      "x": 590,
+      "y": 62,
+      "w": 490,
+      "h": 196
+    },
+    {
+      "type": "text",
+      "x": 610,
+      "y": 76,
+      "text": "Available crew members: 0",
+      "size": 18,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 610,
+      "y": 150,
+      "text": "No available crew members",
+      "size": 17,
+      "bold": false
     },
     {
       "type": "badge",
       "x": 28,
-      "y": 250,
+      "y": 277,
       "w": 460,
-      "h": 40,
+      "h": 34,
       "label": "One more crew member needed",
       "state": "warning",
       "size": 16
@@ -140,7 +114,7 @@
     {
       "type": "button",
       "x": 810,
-      "y": 250,
+      "y": 273,
       "w": 270,
       "h": 42,
       "label": "Confirm plan",
