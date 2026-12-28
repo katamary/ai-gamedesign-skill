@@ -24,9 +24,9 @@ If the user explicitly assigns a number, use it unless it conflicts with the log
 
 ## What to record
 
-| Version | Date | What changed | Why | Where to look and what to recheck | Status |
-| --- | --- | --- | --- | --- | --- |
-| 1.2.1 | [DD.MM.YYYY] | Clarified the cue shown when the player can't remove a doorstop | Development and QA need the same expectations about the cue | SYS-R-01, SYS-AC-02, SYS-TC-02 | Draft clarification |
+| Version | Date | What changed | Why | Where to look and what to recheck |
+| --- | --- | --- | --- | --- |
+| 1.2.1 | [DD.MM.YYYY] | Clarified the cue shown when the player can't remove a doorstop | Development and QA need the same expectations about the cue | SYS-R-01, SYS-AC-02, SYS-TC-02 |
 
 Link to sections, rule or test IDs, or the decision record. The version in the header must match the latest entry. Include who made the edit when known and useful; don't guess. Approved translations of the same document share its content version. Translation alone doesn't bump it again.
 
@@ -39,7 +39,7 @@ On request, show the current version and entries for the relevant date range, ve
 
 ## Handing a change to the team
 
-1. Confirm that the design owner has approved the change; keep proposals in Open Questions until then. Compare against the current version. Give an independent new rule a stable ID; keep the existing ID when clarifying a rule. Change the rule in one authoritative place. Remove a resolved question from the active list and use the history entry to link it to the resulting rule.
+1. Confirm that the design owner has approved the change; keep proposals in a separate working list outside the spec until then. Compare against the current version. Give an independent new rule a stable ID; keep the existing ID when clarifying a rule. Change the rule in one authoritative place. Remove a resolved question from the active list and use the history entry to link it to the resulting rule.
 2. Review every section and relevant role, but edit only what changed. Check scenarios and exceptions, functional requirements and dependencies, QA criteria, UI and content, analytics metrics and events, and the readiness or blockers the project manager needs. Keep document approval, implementation, and test results separate.
 3. Bump the version and date. Record the before and after, why it changed, exact links, who needs to act, and what to retest. Try at least one natural-language query without the ID and check that the link lands in the intended viewer. Don’t clutter the working spec with “NEW” markers.
 4. Draft a notice with the version and status, what changed, who is affected and what they need to do, and exact links. Use the agreed team channel for the shared summary and direct messages only for people who need to act. Flag work-blocking changes for immediate notice. Without approval to distribute it, show the draft; don’t send it or assign work.

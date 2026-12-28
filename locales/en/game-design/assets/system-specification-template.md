@@ -2,7 +2,7 @@
 
 **At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
 
-> Replace the bracketed prompts. Working sections contain only approved facts and decisions, including explicitly approved temporary settings, even in a draft. Never include AI proposals, alternatives, or unapproved values there, even with labels. Put them exclusively in Open Questions; in the related section, include only a Q ID reference when needed. Once approved, update every affected section, close the question, and log the change. For a small system you can combine sections, but keep the user stories, acceptance criteria, and tests. Remove sections that don't apply. Delete this note when the spec is complete. Replace the SYS prefix in each ID with the system's unique short code.
+> Replace the bracketed prompts. A spec contains only approved facts, rules, and explicitly approved temporary settings. Keep open questions, proposals, missing-data notes, process commentary, and actual test results outside the spec; do not include question references in place of requirements. Agree on missing requirements before handing off affected scope. Delete this note and irrelevant sections when done. Replace SYS with the system's unique short code.
 
 ## 1. System overview
 
@@ -10,12 +10,10 @@
 - **Author:** [document author].
 - **Document version:** [current version, e.g. 0.1.0].
 - **Last updated:** [DD.MM.YYYY].
-- **Document status:** [draft / in review / approved by design].
 - **Stage:** [prototype / system].
 - **Design owner:** [name or not assigned].
-- **Audience:** [design / development / QA / other].
+- **Audience:** [design / developmentA / other].
 - **Design context:** [links to the problem, hypothesis, concept, and decisions].
-- **Implementation under test:** [build link and version, or not yet built].
 
 Document approval doesn't establish implementation readiness or mean tests have passed. Track these separately.
 
@@ -29,11 +27,11 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 **Out of scope:** [significant exclusions and links to related systems].
 
-**Measure of success:** [observable behavior change or metric, how to compare, and data source; link to Q if undecided].
+**Measure of success:** [observable behavior change or metric, how to compare, and data source].
 
 ## 3. Player scenarios
 
-**Write one scenario per completed player action.** Give each self-contained action its own goal, initial state, numbered steps (player action, system response, and feedback when needed), and observable end result. If it leads to another self-contained action, link to that separate scenario. Do not split individual steps or exceptions into separate scenarios. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
+**Write one scenario per completed player action.** Give each self-contained action its own goal, initial state, numbered steps (player action, system response, and feedback when needed), and observable end result. If it leads to another self-contained action, link to that separate scenario. Do not split individual steps or exceptions into separate scenarios. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Clarify undecided cases separately; do not leave questions in place of rules.
 
 ### SYS-US-01. [Short name for the player need]
 
@@ -56,9 +54,9 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 | Branch / originating step | Condition | System response and feedback | Continue / end | Rule / criterion |
 |---|---|---|---|---|
-| 1a / step 1 | [condition for rejection or alternative] | [what changes, what stays the same, and the player cue] | [return to step N or end] | [SYS-R / SYS-AC / Q] |
+| 1a / step 1 | [condition for rejection or alternative] | [what changes, what stays the same, and the player cue] | [return to step N or end] | [SYS-R / SYS-AC] |
 
-[Cover only meaningful branches, including interruption and repeated input where relevant. If none apply, say so instead of including the table. Link unknown responses to Q.]
+[Cover only meaningful branches, including interruption and repeated input where relevant. If none apply, say so instead of including the table.]
 
 **End state on success:** [system state and outcome for the player; controls, resources, and temporary states if they changed].
 
@@ -85,7 +83,7 @@ Keep the rule ID stable across renames and translations. Link directly to this s
 - **Condition and action:** [what happens and under what circumstances].
 - **Outcome:** [what changes and what important state stays the same].
 - **Feedback:** [what the player sees, hears, or feels; link to UI or audio requirements if available].
-- **Rejected action / conflicting conditions:** [rejection outcome, priority rules, or Q link].
+- **Rejected action / conflicting conditions:** [rejection outcome, priority rules,].
 
 ## 5. Settings and math model
 
@@ -93,9 +91,9 @@ Keep the rule ID stable across renames and translations. Link directly to this s
 
 | ID / variable | Parameter and effect | Data type | Units | Default | Range / constraints | Status / source |
 |---|---|---|---|---|---|---|
-| SYS-P-01 / [name] | [what it controls and how it affects play or balance] | [float / integer / boolean / curve / other] | [units or not applicable] | [approved value or Q ID] | [limits and allowed range] | [decision / Q] |
+| SYS-P-01 / [name] | [what it controls and how it affects play or balance] | [float / integer / boolean / curve / other] | [units or not applicable] | [approved value] | [limits and allowed range] | [decision] |
 
-**Designer access to settings:** [where each parameter is edited: table, profile, asset, inspector, or panel; global or per instance; when changes take effect]. Describe the approved configuration surface even if it has not yet been built; put undecided approaches in Open Questions. Keep data types and units separate.
+**Designer access to settings:** [where each parameter is edited: table, profile, asset, inspector, or panel; global or per instance; when changes take effect]. Describe the approved configuration surface even if it has not yet been built; clarify undecided approaches outside the spec. Keep data types and units separate.
 
 **Parameter dependencies:** [dependencies, shared sources in other systems, combination limits, and, for curves, the meaning of the axes and where the curve applies].
 
@@ -109,9 +107,9 @@ If parameters live in a separate table, link to the current source rather than c
 
 | Related system | Data or state read / changed | Risk or impact on the economy | How to test |
 |---|---|---|---|
-| [system] | [dependency] | [consequence] | [AC / TC / Q] |
+| [system] | [dependency] | [consequence] | [AC / TC] |
 
-**Edge cases:** [as applicable: interruption, repeated input, simultaneous events, save/load, and boundary values]. Link each important case to a rule and criterion or an open question.
+**Edge cases:** [as applicable: interruption, repeated input, simultaneous events, save/load, and boundary values]. Link each important case to a rule and criterion.
 
 
 ## 7. Interface and content
@@ -120,9 +118,9 @@ If parameters live in a separate table, link to the current source rather than c
 
 ## 8. Analytics and telemetry
 
-[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; put undecided items in Open questions.]
+[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; clarify undecided items outside the spec.]
 
-Omit analytics when it is out of scope. If it is needed but not yet agreed, record the blocker in Open questions.
+Include only agreed analytics; omit the section if inapplicable.
 
 ## 9. Acceptance criteria
 
@@ -132,7 +130,6 @@ Omit analytics when it is out of scope. If it is needed but not yet agreed, reco
 - **Given:** [unambiguous starting conditions].
 - **When:** [action or event].
 - **Then:** [observable outcome and feedback; link to the parameter rather than copying its value].
-- **Unresolved conditions:** [none / Q that blocks the test].
 
 ### SYS-AC-02. [Rejected action or boundary case]
 
@@ -140,7 +137,6 @@ Omit analytics when it is out of scope. If it is needed but not yet agreed, reco
 - **Given:** [rejection condition or boundary].
 - **When:** [action].
 - **Then:** [what happened, what didn't happen, and what feedback the player received].
-- **Unresolved conditions:** [none / Q].
 
 Give every story enough criteria to test it. Include rejected actions and boundaries when they follow from the rules. Leave unconfirmed behavior open.
 
@@ -160,48 +156,32 @@ Give every story enough criteria to test it. Include rejected actions and bounda
 | 2 | [next action] | [verifiable outcome] |
 
 - **State after the test / reset:** [what remains and how to set up the next run].
-- **Blocking questions:** [none / Q].
 
 [Repeat for rejected actions, boundaries, and other criteria. Don't use “the system works correctly” as an expected outcome.]
 
-### Test run log
-
-| Test | Build / settings | Date / tester | Actual result | Status | Evidence / issue |
-|---|---|---|---|---|---|
-| SYS-TC-01 | [version / settings] | — | Not tested | Not run | — |
-
-Statuses: Not run, Passed, Failed, Blocked. For a blocked test, record the reason. Fill in results only after running the test. Use a new entry for each rerun.
+Record actual test results in a separate QA run log.
 
 ## 11. Requirements coverage
 
-| Story | Rules | Criteria | Test cases | Gaps |
-|---|---|---|---|---|
-| SYS-US-01 | SYS-R-01 | SYS-AC-01, SYS-AC-02 | SYS-TC-01, [rejection test] | [Q / test missing / none] |
+| Story | Rules | Criteria | Test cases |
+|---|---|---|---|
+| SYS-US-01 | SYS-R-01 | SYS-AC-01, SYS-AC-02 | SYS-TC-01, [rejection test] |
 
-Check that the main scenario and meaningful branches of every story have acceptance criteria. Give each criterion a test or an explicit gap. Cite the story step or branch in criteria and tests when it helps identify the behavior being tested. Link only to existing IDs and leave blockers visible even when the coverage table looks complete.
+Check that the main scenario and meaningful branches of every story have acceptance criteria. Give each criterion a test. Cite the story step or branch in criteria and tests when it helps identify the behavior being tested. Link only to existing IDs.
 
 ## 12. Player experience validation
 
-- **Playtest question:** [what you want to learn about player understanding or behavior].
+- **Playtest goal:** [what you want to learn about player understanding or behavior].
 - **Scenario and audience:** [test conditions].
 - **Observations and metrics:** [what you measure and how you distinguish success, failure, and inconclusive evidence].
-- **Result and design decision:** [not tested / evidence link and conclusion].
 
 Keep **Works → Clear → Polished** distinct. Functional tests don't show whether the system is engaging or achieves the intended effect. Long-term impact may need to be tested after the implementation is ready.
 
-## 13. Open questions
+## 13. Change history
 
-| ID | Question | What it blocks | Owner / resolution |
-|---|---|---|---|
-| SYS-Q-01 | [unknown] | [rule, implementation, criterion, test] | [if known / not assigned] |
-
-**Readiness:** [what's defined, what still blocks implementation or acceptance, and the design decision].
-
-## 14. Change history
-
-| Version | Date | What changed | Why | Where to look and what to recheck | Status |
-| --- | --- | --- | --- | --- | --- |
-| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
+| Version | Date | What changed | Why | Where to look and what to recheck |
+| --- | --- | --- | --- | --- |
+| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] |
 
 Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.
 

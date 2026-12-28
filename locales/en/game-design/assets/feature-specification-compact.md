@@ -2,7 +2,7 @@
 
 **At a glance.** [In one paragraph, explain what the system is, what the player does, and what they get out of it. Leave detailed rules for later.]
 
-A compact working spec for one feature, mechanic, or small system. Replace bracketed prompts with the details of the feature. Working sections contain only approved facts, rules, and explicitly approved temporary settings, even in a draft. Never put AI suggestions, alternatives, or unapproved values there, even with a Proposal label. Put them only in Open Questions; use a Q reference elsewhere when needed. After approval, update all affected sections, close the question, and log the change. For complex dependencies, many related stories, or a separate QA run log, use the [full template](system-specification-template.md).
+A compact working spec for one feature, mechanic, or small system. Include only approved facts, rules, and explicitly approved temporary settings. Keep open questions, proposals, missing-data notes, process commentary, and actual test results separately; do not use question references in place of requirements. Agree on missing requirements before handing off affected scope. Replace the bracketed prompts and remove this note. Use the [full template](system-specification-template.md) for a complex system.
 
 ## System overview
 
@@ -10,8 +10,8 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 - **Document version:** [current version, e.g. 0.1.0].
 - **Last updated:** [DD.MM.YYYY].
 - **Author:** [name / not specified].
-- **Status and audience:** [draft, in review, or ready to implement; intended readers].
-- **Build and settings under test:** [if applicable / not run].
+- **Audience:** [intended readers].
+- **Settings:** [approved settings, if applicable].
 
 ## 1. Purpose
 
@@ -20,7 +20,7 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 
 ## 2. Player scenarios
 
-**Write one scenario per completed player action.** Give each self-contained action its own goal, initial state, numbered steps (player action, system response, and feedback when needed), and observable end result. If it leads to another self-contained action, link to that separate scenario. Do not split individual steps or exceptions into separate scenarios. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
+**Write one scenario per completed player action.** Give each self-contained action its own goal, initial state, numbered steps (player action, system response, and feedback when needed), and observable end result. If it leads to another self-contained action, link to that separate scenario. Do not split individual steps or exceptions into separate scenarios. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Clarify undecided cases separately; do not leave questions in place of rules.
 
 ### SYS-US-01. [Name the player need]
 
@@ -34,14 +34,14 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 
 | Branch | Condition | Response and feedback | Continuation or exit |
 | --- | --- | --- | --- |
-| 1a | [meaningful rejection, alternative, or interruption] | [what the player sees and what stays unchanged; or SYS-Q-01] | [next step / end of scenario] |
+| 1a | [meaningful rejection, alternative, or interruption] | [what the player sees and what stays unchanged] | [next step / end of scenario] |
 
 **End state:** [what changes on success and what stays the same in a meaningful rejection case].  
 **Links:** SYS-R-01, SYS-AC-01. Repeat this block for each distinct player need.
 
 ## 3. Rules and states
 
-Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters; link unknowns to an open question. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
+Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
 
 | ID | Condition or event | Rule and state transition | Status / source |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Give frequently cited rules a stable ID-based anchor and a descriptive heading. 
 
 | ID / variable | Parameter and effect | Type / units | Value | Status | Constraints | Where to configure / links |
 | --- | --- | --- | --- | --- | --- | --- |
-| SYS-P-01 / [name] | [what it affects] | [type and unit] | [approved value / Q ID] | [approved / explicitly approved for prototype / Q ID] | [range or condition] | [setting owner, rule, and criterion] |
+| SYS-P-01 / [name] | [what it affects] | [type and unit] | [approved value] | [approved / explicitly approved for prototype] | [range or condition] | [setting owner, rule, and criterion] |
 
 If the mechanic calculates a resource amount or another value, state the calculation, when it applies, and the expected behavior if the action is rejected. Label example numbers as test data. If there are no settings or calculations, mark them as not applicable.
 
@@ -64,9 +64,9 @@ If the mechanic calculates a resource amount or another value, state the calcula
 
 ## 6. Analytics and telemetry
 
-[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; put undecided items in Open questions.]
+[For each metric, give the question, formula with numerator and denominator, observation window, and useful breakdowns. For each event, give the exact trigger, fields and join keys, duplicate handling, and a rule or test link. Distinguish player intent from a confirmed outcome. Don’t invent schemas or values; clarify undecided items outside the spec.]
 
-Omit analytics when it is out of scope. If it is needed but not yet agreed, record the blocker in Open questions.
+Include only agreed analytics; omit the section if inapplicable.
 
 ## 7. Acceptance criteria and linked tests
 
@@ -76,19 +76,11 @@ Omit analytics when it is out of scope. If it is needed but not yet agreed, reco
 
 Cover a common scenario and a meaningful rejection or edge case. An unrun test hasn't passed; confirming technical behavior doesn't establish that the rule is clear or that the experience works as intended.
 
-## 8. Open questions
+## 8. Change history
 
-| ID | Decision needed | What it blocks |
-| --- | --- | --- |
-| SYS-Q-01 | [open question; link from the related branch or rule] | [implementation, acceptance, or a specific test] |
-
-**Readiness:** [what's specified and what still needs agreement or verification].
-
-## 9. Change history
-
-| Version | Date | What changed | Why | Where to look and what to recheck | Status |
-| --- | --- | --- | --- | --- | --- |
-| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] | [draft / approved / etc.] |
+| Version | Date | What changed | Why | Where to look and what to recheck |
+| --- | --- | --- | --- | --- |
+| [version] | [DD.MM.YYYY] | [substantive edit] | [reason] | [sections, rules, stories, and tests] |
 
 Add an entry using the [document version and history guide](../references/document-history.md), or link to the project's shared log.
 
