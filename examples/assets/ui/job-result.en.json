@@ -1,21 +1,21 @@
 {
   "width": 1108,
-  "height": 340,
+  "height": 400,
   "title": "Job result",
-  "description": "Success: required roll 5–20, rolled 5; reward 5, currency 10. Defeat: required roll 5–20, rolled 4; reward 0, currency 5.",
+  "description": "Small B: required 8–20, rolled 8 or 7. Success pays 6, currency 11; defeat pays 0, currency 5. Continue ends the turn.",
   "elements": [
     {
       "type": "panel",
       "x": 28,
       "y": 20,
       "w": 490,
-      "h": 300
+      "h": 360
     },
     {
       "type": "text",
       "x": 46,
       "y": 35,
-      "text": "Reward: +5",
+      "text": "Reward: +6",
       "size": 17,
       "bold": true
     },
@@ -23,7 +23,7 @@
       "type": "text",
       "x": 500,
       "y": 35,
-      "text": "Currency: 10",
+      "text": "Currency: 11",
       "size": 17,
       "bold": true,
       "align": "right"
@@ -33,7 +33,7 @@
       "x": 46,
       "y": 75,
       "w": 454,
-      "h": 224
+      "h": 284
     },
     {
       "type": "badge",
@@ -69,7 +69,7 @@
       "y": 203,
       "w": 180,
       "h": 75,
-      "label": "5–20",
+      "label": "8–20",
       "state": "default",
       "size": 30
     },
@@ -79,7 +79,7 @@
       "y": 203,
       "w": 180,
       "h": 75,
-      "label": "5",
+      "label": "8",
       "state": "selected",
       "size": 30
     },
@@ -88,7 +88,7 @@
       "x": 590,
       "y": 20,
       "w": 490,
-      "h": 300
+      "h": 360
     },
     {
       "type": "text",
@@ -112,7 +112,7 @@
       "x": 608,
       "y": 75,
       "w": 454,
-      "h": 224
+      "h": 284
     },
     {
       "type": "badge",
@@ -148,7 +148,7 @@
       "y": 203,
       "w": 180,
       "h": 75,
-      "label": "5–20",
+      "label": "8–20",
       "state": "default",
       "size": 30
     },
@@ -158,9 +158,29 @@
       "y": 203,
       "w": 180,
       "h": 75,
-      "label": "4",
+      "label": "7",
       "state": "warning",
       "size": 30
+    },
+    {
+      "type": "button",
+      "x": 63,
+      "y": 297,
+      "w": 420,
+      "h": 46,
+      "label": "Continue",
+      "state": "active",
+      "size": 17
+    },
+    {
+      "type": "button",
+      "x": 625,
+      "y": 297,
+      "w": 420,
+      "h": 46,
+      "label": "Continue",
+      "state": "active",
+      "size": 17
     }
   ]
 }

@@ -14,16 +14,16 @@
 <text x="400" y="165.2" font-size="20" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Малое Б</tspan></text>
 <text x="400" y="196.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Гангстеров нужно: 2</tspan></text>
 <line x1="400" y1="212" x2="708" y2="212" stroke="#607182" stroke-width="1.2"/>
-<text x="400" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Провал: 1–4 (20%)</tspan></text>
-<text x="400" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Успех: 5–20</tspan></text>
-<text x="400" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Награда за успех: 5</tspan></text>
+<text x="400" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Провал: 1–7 (35%)</tspan></text>
+<text x="400" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Успех: 8–20</tspan></text>
+<text x="400" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Награда за успех: 6</tspan></text>
 <rect x="400" y="321" width="308" height="34" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="554" y="341.525" font-size="15" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="554" dy="0">Выбрать</tspan></text>
 <rect x="736" y="132" width="344" height="239" rx="12" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/>
 <text x="754" y="165.2" font-size="20" font-weight="700" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Крупное</tspan></text>
 <text x="754" y="196.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Гангстеров нужно: 3</tspan></text>
 <line x1="754" y1="212" x2="1062" y2="212" stroke="#607182" stroke-width="1.2"/>
-<text x="754" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Провал: 1–9 (45%)</tspan></text>
-<text x="754" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Успех: 10–20</tspan></text>
-<text x="754" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Награда за успех: 17</tspan></text>
+<text x="754" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Провал: 1–10 (50%)</tspan></text>
+<text x="754" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Успех: 11–20</tspan></text>
+<text x="754" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="754" dy="0">Награда за успех: 8</tspan></text>
 <rect x="754" y="321" width="308" height="34" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="908" y="341.525" font-size="15" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="908" dy="0">Выбрать</tspan></text>
 <rect x="860" y="386" width="220" height="32" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="970" y="405.29" font-size="14" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="970" dy="0">Пропустить дела</tspan></text></svg>

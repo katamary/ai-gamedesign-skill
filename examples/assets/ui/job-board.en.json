@@ -132,7 +132,7 @@
       "type": "text",
       "x": 400,
       "y": 225,
-      "text": "Failure: 1–4 (20%)",
+      "text": "Failure: 1–7 (35%)",
       "size": 15,
       "bold": false
     },
@@ -140,7 +140,7 @@
       "type": "text",
       "x": 400,
       "y": 252,
-      "text": "Success: 5–20",
+      "text": "Success: 8–20",
       "size": 15,
       "bold": false
     },
@@ -148,7 +148,7 @@
       "type": "text",
       "x": 400,
       "y": 282,
-      "text": "Payout on success: 5",
+      "text": "Payout on success: 6",
       "size": 16,
       "bold": true
     },
@@ -196,7 +196,7 @@
       "type": "text",
       "x": 754,
       "y": 225,
-      "text": "Failure: 1–9 (45%)",
+      "text": "Failure: 1–10 (50%)",
       "size": 15,
       "bold": false
     },
@@ -204,7 +204,7 @@
       "type": "text",
       "x": 754,
       "y": 252,
-      "text": "Success: 10–20",
+      "text": "Success: 11–20",
       "size": 15,
       "bold": false
     },
@@ -212,7 +212,7 @@
       "type": "text",
       "x": 754,
       "y": 282,
-      "text": "Payout on success: 17",
+      "text": "Payout on success: 8",
       "size": 16,
       "bold": true
     },

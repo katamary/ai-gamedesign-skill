@@ -123,6 +123,16 @@
       "label": "Confirm crew",
       "state": "active",
       "size": 16
+    },
+    {
+      "type": "button",
+      "x": 565,
+      "y": 273,
+      "w": 200,
+      "h": 42,
+      "label": "Back",
+      "state": "default",
+      "size": 16
     }
   ]
 }

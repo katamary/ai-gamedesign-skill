@@ -134,6 +134,16 @@
       "label": "Подтвердить команду",
       "state": "disabled",
       "size": 16
+    },
+    {
+      "type": "button",
+      "x": 565,
+      "y": 273,
+      "w": 200,
+      "h": 42,
+      "label": "Назад",
+      "state": "default",
+      "size": 16
     }
   ]
 }
