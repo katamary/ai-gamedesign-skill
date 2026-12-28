@@ -9,7 +9,7 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.9.
+- **Document version:** 0.1.10.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
 - **Audience:** game design, development, QA.
@@ -57,19 +57,19 @@ The player decides whether to seek a more reliable payout or take a risk for a l
 
 | Step | Action or event | Conditions | System response | Player feedback |
 | --- | --- | --- | --- | --- |
-| 1 | The player starts assigning crew to the selected job | Crew assignments can be changed | The game shows crew members available for the job ([DD-R-02](#dd-r-02)) | The required number, current crew, and available members are visible |
-| 2 | The player selects an available crew member | The crew has a vacant slot | The game adds the selected person to the crew | The crew, number of vacant slots, and list of available members update |
+| 1 | The player starts assigning crew to the selected job | Crew assignments can be changed | The game opens the Crew assignment interface ([DD-R-02](#dd-r-02)) | The selected job's crew slots are on the left; available crew members are on the right |
+| 2 | The player clicks an available crew member on the right | The crew has a vacant slot | The game places the member in a vacant slot on the left and removes them from the list on the right | The crew and the assigned and available member counts update |
 | 3 | The player repeats the selection until the crew is complete | The big job requires three | The full crew is assigned. The fourth member remains free | The crew is visibly complete |
-| 4 | If needed, the player removes one selected member and assigns an available replacement | Crew assignments can be changed | The removed member becomes available; the replacement joins the crew | The new crew and the available member are visible |
+| 4 | If needed, the player clicks an assigned member on the left, then selects another from the list on the right | Crew assignments can be changed | The first click empties the slot and returns the member to the available list. The second follows step 2 | The same screen first shows the empty slot and both available members, then the new crew |
 | 5 | The player confirms the plan | Every selected job has a complete crew and no one is assigned more than once | The game locks the crews; assigned jobs wait for rolls ([DD-R-02](#dd-r-02)) | Rolls are available for the assigned jobs |
 
 **Branches:**
 
 | Branch | Condition | Response and feedback | Continuation or exit |
 | --- | --- | --- | --- |
-| 2a | The crew member is already assigned to a job | Double assignment is prohibited; the existing assignment is visible | Step 2 |
-| 2b | The crew is already complete | No additional member can be added; selected members can still be replaced before confirmation | Step 4 |
-| 3a | The player tries to confirm a plan with an incomplete crew | The plan is not confirmed; the missing number of crew members is shown | Step 2 |
+| 2a | The crew member is already assigned to a job | Double assignment is prohibited. Assigned members are absent from the available list and visible in the crew of the corresponding job | Step 2 |
+| 2b | The crew is already complete | Clicking an available member does not change the crew. To replace a member, first empty a slot | Step 4 |
+| 3a | The player tries to confirm a plan with an incomplete crew | The Confirm plan button is disabled. The number of members still to assign is shown | Step 2 |
 | 3b | The player wants to assign crew to another job | The player selects a job from the board and allocates the remaining crew. When both small jobs are selected, two separate crews of two form a valid plan | [DD-US-01](#dd-us-01), step 3; then step 1 of this scenario |
 | 3c | The player tries to assign a big and a small job with four crew members | The plan cannot be confirmed; the game shows that one crew member is missing ([DD-R-02](#dd-r-02)) | The player changes the selected jobs or assignments |
 | 4a | The player removes all crew members from a job | They become available for assignment again; the job is removed from the plan | [DD-US-01](#dd-us-01), step 2, or **Skip jobs** with an empty plan (branch 3b of DD-US-01) |
@@ -137,9 +137,9 @@ At the start of the turn, the game determines the total number of crew members G
 
 ### DD-R-02. Crew assignments and confirmation
 
-The player chooses specific available crew members for each job. Upon confirmation, the assigned number must equal that job's crew requirement; assigning more is not allowed. Before confirmation, the player can remove a member (who becomes available) and select a replacement. Removing all crew members from a job removes it from the plan. No member can be assigned twice. The generator restriction in [DD-R-01](#dd-r-01) applies to each offer individually; the total assigned across multiple jobs may equal the total number of crew members.
+The player chooses specific available crew members for each job in the Crew assignment interface. The selected job's crew slots are on the left and the list of available crew members is on the right. Clicking an available member on the right places them in a vacant slot on the left and removes them from the list. If all slots are occupied, the click does not change the crew. Before confirmation, clicking an assigned member on the left empties their slot and returns them to the list on the right. The player can click another available member to fill the slot. These changes take place in the same interface; counts and lists update after each action. Upon confirmation, the assigned number must equal that job's crew requirement; assigning more is not allowed. Removing all crew members from a job removes it from the plan. No member can be assigned twice. The generator restriction in [DD-R-01](#dd-r-01) applies to each offer individually; the total assigned across multiple jobs may equal the total number of crew members.
 
-If a selected job lacks a full crew or the overall plan requires more people than are available, the game will not confirm the plan and shows how many crew members are missing.
+If a selected job lacks a full crew or the overall plan requires more people than are available, the Confirm plan button is disabled. The game shows how many members still need to be assigned; if no crew members are available, it shows the shortfall.
 
 Once the plan is confirmed, its crews are locked. Assigned jobs wait for rolls. With nobody assigned to any job, the player can choose **Skip jobs** and end the turn without earning rewards.
 
@@ -228,7 +228,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | State / rule | What the player needs to understand or do | Feedback and asset |
 | --- | --- | --- |
 | Board, before assignment ([DD-R-01](#dd-r-01)) | Compare risk and possible income | Eligible job cards; crew requirement, payout, failure chance, roll ranges; currency counter |
-| Crew selection ([DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02)) | Select and replace specific crew members if needed | Selected job's crew, required crew size, number of vacant slots; list of available crew members |
+| Crew selection ([DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02)) | Select and replace specific crew members if needed | Left: selected job's crew slots and assigned count; right: available crew member list and count; clicking a member moves them between the list and a slot; confirmation button availability updates |
 | Invalid assignment ([DD-R-02](#dd-r-02)) | Understand why the plan cannot be confirmed | If crew are short, shows how many people are missing |
 | Waiting for roll ([DD-R-03](#dd-r-03)) | Roll the die or use alternative input | Die, tray, **Roll die** control; **Skip jobs** is available with an empty plan before rolling |
 | Accepted gesture / cancellation ([DD-R-03](#dd-r-03), [DD-R-04](#dd-r-04)) | Distinguish a roll from a canceled gesture | Trajectory and bounces; die returns to its starting position on cancellation |
@@ -251,9 +251,13 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 
 ![Initial crew assignment state](assets/ui/crew-initial.en.svg)
 
-**Replacing a member.** The player removes C from the job and assigns D to the vacant slot. The game shows the updated crew and the member who is now free.
+**Changing the crew.** A, B and C are assigned; D is available. The player clicks C in the third slot. The slot becomes vacant, C appears in the list on the right, and confirmation is disabled. Both C and D are now available for assignment.
 
-![Crew before and after replacing a member](assets/ui/crew-selection.en.svg)
+![Crew assignment after emptying a slot](assets/ui/crew-selection.en.svg)
+
+The player clicks D on the right. D fills the vacant slot, C remains available. The crew is complete and confirmation is enabled.
+
+![Crew assignment after filling the vacant slot](assets/ui/crew-replaced.en.svg)
 
 **Incomplete crew.** Two of the three slots in the selected big job are occupied, and no crew members are available on the right. One more member is needed. Plan confirmation is unavailable.
 
@@ -295,7 +299,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | <a name="dd-ac-05"></a>DD-AC-05 | [DD-US-03](#dd-us-03): 1–3; [DD-US-04](#dd-us-04): 1, 1a, 1b; [DD-R-04](#dd-r-04), [DD-P-06](#dd-p-06) | Generated card with f failing faces → f fails and pays 0; f+1 succeeds and pays the card's payout | <a name="dd-tc-05"></a>DD-TC-05: check each profile's boundaries; with two small jobs, resolve them in the chosen order and check each separate outcome |
 | <a name="dd-ac-06"></a>DD-AC-06 | [DD-US-03](#dd-us-03): 2c, 3a, 3b; [DD-R-04](#dd-r-04) | Repeated input during animation cannot create another roll; closing before the save does not alter the currency counter; closing after the save restores the outcome without a duplicate credit | <a name="dd-tc-06"></a>DD-TC-06: repeat input; interrupt before the save and after the save before animation ends; compare outcome and currency counter |
 | <a name="dd-ac-07"></a>DD-AC-07 | [DD-US-01](#dd-us-01): 3b; [DD-US-04](#dd-us-04): 1, 1a, 1b, 2, 2a; [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05) | The currency counter increases by the sum of rewards: starting at 0, the final value is 0, 5, 10, or 17 depending on the outcomes. For any initial value C, the final counter is C plus the sum of rewards. Skipping jobs does not change the counter. At turn end all crew members are available | <a name="dd-tc-07"></a>DD-TC-07: check skipped jobs, big job rolls 9 and 10, success on one and both small jobs; repeat rewards with a nonzero starting counter; compare the currency counter and end state of the crew |
-| <a name="dd-ac-11"></a>DD-AC-11 | [DD-US-02](#dd-us-02): 1–5, 2a, 2b, 3a, 4a; [DD-R-02](#dd-r-02) | The player can select any three of four free crew members for the big job, replace one, or remove all; an incomplete crew cannot be confirmed and excess or duplicate assignments are impossible; confirmation locks the crew | <a name="dd-tc-11"></a>DD-TC-11: select three, replace one with the fourth, check excess and duplicate assignment rejection and incomplete-plan confirmation; remove all and check availability; assign and confirm the crew again |
+| <a name="dd-ac-11"></a>DD-AC-11 | [DD-US-02](#dd-us-02): 1–5, 2a, 2b, 3a, 3c, 4a; [DD-R-02](#dd-r-02) | On the same screen, clicking available and assigned members respectively fills and empties slots; lists and counts update. The player can select any three of four available members, replace one or remove all. At 2 of 3, confirmation is disabled whether or not a member is available. Excess or duplicate assignments are impossible; confirmation locks the crew | <a name="dd-tc-11"></a>DD-TC-11: assign A, B, C; click C on the left and check 2 of 3, C and D available, confirmation disabled; click D on the right and check 3 of 3, C available, confirmation enabled. Check that the screen and control positions stay the same. Check excess and duplicate assignment rejection. Select both a small and a big job, fill the small job and two slots of the big job: none available, confirmation disabled, one member missing. Remove all, check availability; assign and confirm the crew again |
 
 **Clear.** Reaching the goal alone does not demonstrate that the player understands and can use the mechanic independently.
 
@@ -303,7 +307,7 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | --- | --- | --- | --- |
 | <a name="dd-ac-08"></a>DD-AC-08 | [DD-US-01](#dd-us-01): 1–3, 3a | A new player sees the fixed board → independently explains that two small jobs offer a better chance of receiving at least one reward, while the big job can yield a larger reward; chooses a goal and jobs | <a name="dd-tc-08"></a>DD-TC-08: do not assign a “correct” goal; ask what the player wants to achieve and what risk they are taking; record the choice and explanation separately |
 | <a name="dd-ac-09"></a>DD-AC-09 | [DD-US-03](#dd-us-03): 1–3; [DD-US-04](#dd-us-04): 1 | Before learning the rule, a new player predicts what a strong throw does → tries a throw without verbal help, explains the outcome using the face and threshold, and distinguishes throwing force from success odds on a subsequent independent attempt | <a name="dd-tc-09"></a>DD-TC-09: ask for a prediction without giving hints, observe input and explanation, check independent repetition. If the prediction is wrong, identify the cue that created that expectation; test whether the cue can be improved before adding more instruction |
-| <a name="dd-ac-12"></a>DD-AC-12 | [DD-US-02](#dd-us-02): 1–5 | A new player chooses three of four specific crew members, replaces one, and explains from the interface who is available and who is assigned, without hints | <a name="dd-tc-12"></a>DD-TC-12: ask a player to assemble and change the crew; observe actions and explanations without prompts |
+| <a name="dd-ac-12"></a>DD-AC-12 | [DD-US-02](#dd-us-02): 1–5 | A new player chooses three of four specific crew members, replaces one in the same interface, and explains who is available and who is assigned, without hints | <a name="dd-tc-12"></a>DD-TC-12: ask a player to assemble and change the crew; observe actions and explanations without prompts |
 
 **Polished.**
 
@@ -325,3 +329,4 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | 0.1.7 | 2026-12-28 | Added interface sketches for all four player scenarios and their meaningful states. | Make the game system easier to understand | Section 5, [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04) |
 | 0.1.8 | 2026-12-28 | Narrowed the system scope to job rewards and updating the currency counter. Updated the relevant scenario, rules, math model, criteria, and sketches. | Separate distinct game systems | [DD-US-04](#dd-us-04), [DD-R-04](#dd-r-04), [DD-R-05](#dd-r-05), sections 4–6 |
 | 0.1.9 | 2026-12-28 | Refined the incomplete-crew sketch to show the selected job and list of available crew members. | Make crew assignment clearer | Section 5, [DD-US-02](#dd-us-02) |
+| 0.1.10 | 2026-12-28 | Specified assignment and replacement using the same crew interface; illustrated the vacant and filled slot states and updated acceptance criteria. | One crew assignment interface | [DD-US-02](#dd-us-02), [DD-R-02](#dd-r-02), section 5, [DD-AC-11](#dd-ac-11)–12 |
