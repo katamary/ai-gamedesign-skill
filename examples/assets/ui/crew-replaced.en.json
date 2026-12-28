@@ -2,7 +2,7 @@
   "width": 1108,
   "height": 330,
   "title": "Crew assignment",
-  "description": "A, B and D are assigned; C is available. The plan can be confirmed.",
+  "description": "A, B and D are assigned; C is available. The crew can be confirmed.",
   "elements": [
     {
       "type": "text",
@@ -120,7 +120,7 @@
       "y": 273,
       "w": 270,
       "h": 42,
-      "label": "Confirm plan",
+      "label": "Confirm crew",
       "state": "active",
       "size": 16
     }

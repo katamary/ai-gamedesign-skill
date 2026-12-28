@@ -2,7 +2,7 @@
   "width": 1108,
   "height": 310,
   "title": "Job result",
-  "description": "After Small A succeeds, currency is 5. The same result window for Small B shows success on 5 with reward 5 and total 10, or failure on 4 with reward 0 and total 5.",
+  "description": "Before rolling for Small B, currency is 5. A roll of 5 succeeds and credits 5 for a total of 10; a roll of 4 fails and leaves the total at 5.",
   "elements": [
     {
       "type": "panel",
