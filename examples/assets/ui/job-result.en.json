@@ -67,7 +67,7 @@
       "type": "text",
       "x": 46,
       "y": 250,
-      "text": "Cash: 17",
+      "text": "Currency: 17",
       "size": 16,
       "bold": true
     },
@@ -134,7 +134,7 @@
       "type": "text",
       "x": 608,
       "y": 250,
-      "text": "Cash: 0",
+      "text": "Currency: 0",
       "size": 16,
       "bold": true
     }

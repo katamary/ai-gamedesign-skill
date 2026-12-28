@@ -2,7 +2,7 @@
   "width": 1108,
   "height": 430,
   "title": "Choosing a job",
-  "description": "Job board: two small and one big job, four available crew members, costs and payouts.",
+  "description": "Job board: two small and one big job, four available crew members, the currency counter and rewards.",
   "elements": [
     {
       "type": "text",
@@ -16,7 +16,7 @@
       "type": "card",
       "x": 28,
       "y": 54,
-      "w": 252,
+      "w": 510,
       "h": 60,
       "label": "Available: 4",
       "detail": "Crew",
@@ -25,33 +25,11 @@
     },
     {
       "type": "card",
-      "x": 296,
+      "x": 558,
       "y": 54,
-      "w": 252,
+      "w": 522,
       "h": 60,
-      "label": "Cash: 0",
-      "detail": "",
-      "state": "default",
-      "size": 16
-    },
-    {
-      "type": "card",
-      "x": 564,
-      "y": 54,
-      "w": 252,
-      "h": 60,
-      "label": "Upkeep: 5",
-      "detail": "",
-      "state": "default",
-      "size": 16
-    },
-    {
-      "type": "card",
-      "x": 832,
-      "y": 54,
-      "w": 252,
-      "h": 60,
-      "label": "Upgrade: 7",
+      "label": "Currency: 0",
       "detail": "",
       "state": "default",
       "size": 16

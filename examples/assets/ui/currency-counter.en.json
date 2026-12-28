@@ -1,0 +1,152 @@
+{
+  "width": 1108,
+  "height": 281,
+  "title": "Currency counter updates",
+  "description": "Success on the first small job increases the counter from zero to five. Success on the second adds five; failure leaves the counter at five.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 36,
+      "text": "Small A",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 76,
+      "text": "Currency before reward: 0",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "badge",
+      "x": 46,
+      "y": 112,
+      "w": 308,
+      "h": 46,
+      "label": "Success: +5",
+      "state": "selected",
+      "size": 18
+    },
+    {
+      "type": "divider",
+      "x": 46,
+      "y": 179,
+      "x2": 354,
+      "y2": 179
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 195,
+      "text": "Currency: 5",
+      "size": 22,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 382,
+      "y": 20,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 36,
+      "text": "Small B",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 76,
+      "text": "Currency before reward: 5",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "badge",
+      "x": 400,
+      "y": 112,
+      "w": 308,
+      "h": 46,
+      "label": "Success: +5",
+      "state": "selected",
+      "size": 18
+    },
+    {
+      "type": "divider",
+      "x": 400,
+      "y": 179,
+      "x2": 708,
+      "y2": 179
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 195,
+      "text": "Currency: 10",
+      "size": 22,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 736,
+      "y": 20,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 36,
+      "text": "Small B",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 76,
+      "text": "Currency before reward: 5",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "badge",
+      "x": 754,
+      "y": 112,
+      "w": 308,
+      "h": 46,
+      "label": "Failure: +0",
+      "state": "warning",
+      "size": 18
+    },
+    {
+      "type": "divider",
+      "x": 754,
+      "y": 179,
+      "x2": 1062,
+      "y2": 179
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 195,
+      "text": "Currency: 5",
+      "size": 22,
+      "bold": true
+    }
+  ]
+}
