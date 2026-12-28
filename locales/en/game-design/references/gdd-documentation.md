@@ -120,6 +120,8 @@ Maintain the chain **user story → rules and acceptance criteria → test cases
 
 Give each story a short ID, context, the action, its value, and acceptance criteria in Given → When → Then format or an equivalent. Cover the main uses, significant alternatives and rejections, and boundaries. Don't create a separate story for every exception. One story can have several criteria and tests.
 
+**Split player scenarios by completed actions.** Each scenario describes one self-contained gameplay action with a specific goal, preconditions, and an observable end result. When completing that action leads to another self-contained action, describe the latter in a separate scenario and link the two. Do not turn individual steps or exceptions within a single action into separate scenarios. For example, choosing a job, assigning crew, rolling dice, and receiving the outcome and reward are four scenarios, not four steps of one scenario.
+
 Every story needs a detailed scenario. The “I want to … so I can …” statement alone isn't enough. Include:
 
 - **Preconditions:** system state, available controls, and resources needed to start.

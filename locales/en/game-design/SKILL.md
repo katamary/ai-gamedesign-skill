@@ -58,6 +58,8 @@ In a review, state the last stage verified and what prevents the next one. If al
 
 ## Choose a format
 
+**Split player scenarios by completed actions.** Each scenario describes one self-contained gameplay action with a specific goal, preconditions, and an observable end result. When completing that action leads to another self-contained action, describe the latter in a separate scenario and link the two. Do not turn individual steps or exceptions within a single action into separate scenarios.
+
 **Only agreed requirements belong in the spec.** In the working sections, record only facts and decisions approved by the author or authorized design owner, even while the document is a draft. Do not insert AI suggestions, alternatives, hypotheses, or unapproved values there, even if labeled as proposals. Collect all unresolved items in **Open Questions**; the related section may contain only a reference to the question ID. Once approved, incorporate the decision into the affected sections, close the question, and update the version and change history. Document status and actual test results do not substitute for approval of the rules.
 
 **Keep process notes out of the design.** In GDDs, specifications, and narrative documents, describe the mechanic, system, or story without commentary on the work in progress. Collect pending decisions, unknown conditions, and outstanding checks as separate items in a single **Open Questions** section. Do not repeat them throughout the document; cross-reference an item briefly when it affects a rule or dependency. Keep readiness criteria separate from test progress.

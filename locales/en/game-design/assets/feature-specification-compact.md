@@ -20,7 +20,7 @@ A compact working spec for one feature, mechanic, or small system. Replace brack
 
 ## 2. Player scenarios
 
-**Write one scenario per player goal.** Start with the initial state, number the steps (player action, system response, and feedback when needed), and state the outcome. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
+**Write one scenario per completed player action.** Give each self-contained action its own goal, initial state, numbered steps (player action, system response, and feedback when needed), and observable end result. If it leads to another self-contained action, link to that separate scenario. Do not split individual steps or exceptions into separate scenarios. List exceptions separately and tie each to its step. The scenario shows the player’s path; link to the authoritative rule for behavior. Describe undecided cases only in Open questions and link to them from the relevant step or rule.
 
 ### SYS-US-01. [Name the player need]
 
