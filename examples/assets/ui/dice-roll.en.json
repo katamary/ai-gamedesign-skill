@@ -1,0 +1,149 @@
+{
+  "width": 1108,
+  "height": 355,
+  "title": "Rolling the die",
+  "description": "Before a roll the die is in the tray; after an accepted throw it is moving and repeat input is unavailable. A canceled gesture resets the die.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 490,
+      "h": 307
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 35,
+      "text": "Waiting for roll",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 72,
+      "text": "Big job",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 102,
+      "text": "Failure: 1–9 (45%)  ·  Success: 10–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 128,
+      "text": "Payout on success: 17",
+      "size": 15,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 46,
+      "y": 156,
+      "w": 454,
+      "h": 105
+    },
+    {
+      "type": "card",
+      "x": 233,
+      "y": 200,
+      "w": 80,
+      "h": 48,
+      "label": "d20",
+      "detail": "",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "button",
+      "x": 46,
+      "y": 276,
+      "w": 454,
+      "h": 36,
+      "label": "Roll die",
+      "state": "active",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 590,
+      "y": 20,
+      "w": 490,
+      "h": 307
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 35,
+      "text": "Die in motion",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 72,
+      "text": "Big job",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 102,
+      "text": "Failure: 1–9 (45%)  ·  Success: 10–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 128,
+      "text": "Payout on success: 17",
+      "size": 15,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 608,
+      "y": 156,
+      "w": 454,
+      "h": 105
+    },
+    {
+      "type": "card",
+      "x": 913,
+      "y": 167,
+      "w": 80,
+      "h": 48,
+      "label": "d20",
+      "detail": "",
+      "state": "selected",
+      "size": 15
+    },
+    {
+      "type": "arrow",
+      "x": 770,
+      "y": 238,
+      "x2": 903,
+      "y2": 194
+    },
+    {
+      "type": "button",
+      "x": 608,
+      "y": 276,
+      "w": 454,
+      "h": 36,
+      "label": "Roll die",
+      "state": "disabled",
+      "size": 15
+    }
+  ]
+}

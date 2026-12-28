@@ -1,0 +1,142 @@
+{
+  "width": 1108,
+  "height": 310,
+  "title": "Job result",
+  "description": "Big job: rolling 10 succeeds and pays 17; rolling 9 fails and pays zero.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 490,
+      "h": 270
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 35,
+      "text": "Big job",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 72,
+      "text": "Failure: 1–9  ·  Success: 10–20",
+      "size": 16,
+      "bold": false
+    },
+    {
+      "type": "card",
+      "x": 46,
+      "y": 110,
+      "w": 120,
+      "h": 112,
+      "label": "10",
+      "detail": "Rolled",
+      "state": "default",
+      "size": 30
+    },
+    {
+      "type": "badge",
+      "x": 184,
+      "y": 110,
+      "w": 314,
+      "h": 54,
+      "label": "Success: +17",
+      "state": "selected",
+      "size": 19
+    },
+    {
+      "type": "text",
+      "x": 184,
+      "y": 184,
+      "text": "Payout: 17",
+      "size": 19,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 46,
+      "y": 238,
+      "x2": 500,
+      "y2": 238
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 250,
+      "text": "Cash: 17",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 590,
+      "y": 20,
+      "w": 490,
+      "h": 270
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 35,
+      "text": "Big job",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 72,
+      "text": "Failure: 1–9  ·  Success: 10–20",
+      "size": 16,
+      "bold": false
+    },
+    {
+      "type": "card",
+      "x": 608,
+      "y": 110,
+      "w": 120,
+      "h": 112,
+      "label": "9",
+      "detail": "Rolled",
+      "state": "default",
+      "size": 30
+    },
+    {
+      "type": "badge",
+      "x": 746,
+      "y": 110,
+      "w": 314,
+      "h": 54,
+      "label": "Failure: +0",
+      "state": "warning",
+      "size": 19
+    },
+    {
+      "type": "text",
+      "x": 746,
+      "y": 184,
+      "text": "Payout: 0",
+      "size": 19,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 608,
+      "y": 238,
+      "x2": 1062,
+      "y2": 238
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 250,
+      "text": "Cash: 0",
+      "size": 16,
+      "bold": true
+    }
+  ]
+}

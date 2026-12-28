@@ -1,0 +1,262 @@
+{
+  "width": 1108,
+  "height": 430,
+  "title": "Выбор дела",
+  "description": "Доска дел: два малых и одно крупное дело, четыре свободных гангстера, расходы и награды.",
+  "elements": [
+    {
+      "type": "text",
+      "x": 28,
+      "y": 15,
+      "text": "Доска дел",
+      "size": 23,
+      "bold": true
+    },
+    {
+      "type": "card",
+      "x": 28,
+      "y": 54,
+      "w": 252,
+      "h": 60,
+      "label": "Свободны: 4",
+      "detail": "Гангстеры",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 296,
+      "y": 54,
+      "w": 252,
+      "h": 60,
+      "label": "Касса: 0",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 564,
+      "y": 54,
+      "w": 252,
+      "h": 60,
+      "label": "Содержание: 5",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 832,
+      "y": 54,
+      "w": 252,
+      "h": 60,
+      "label": "Улучшение: 7",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 148,
+      "text": "Малое А",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 183,
+      "text": "Гангстеров нужно: 2",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 46,
+      "y": 212,
+      "x2": 354,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 225,
+      "text": "Провал: 1–4 (20%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 252,
+      "text": "Успех: 5–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 282,
+      "text": "Награда за успех: 5",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 46,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Выбрать",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 382,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 148,
+      "text": "Малое Б",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 183,
+      "text": "Гангстеров нужно: 2",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 400,
+      "y": 212,
+      "x2": 708,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 225,
+      "text": "Провал: 1–4 (20%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 252,
+      "text": "Успех: 5–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 282,
+      "text": "Награда за успех: 5",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 400,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Выбрать",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 736,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 148,
+      "text": "Крупное",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 183,
+      "text": "Гангстеров нужно: 3",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 754,
+      "y": 212,
+      "x2": 1062,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 225,
+      "text": "Провал: 1–9 (45%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 252,
+      "text": "Успех: 10–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 282,
+      "text": "Награда за успех: 17",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 754,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Выбрать",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "button",
+      "x": 860,
+      "y": 386,
+      "w": 220,
+      "h": 32,
+      "label": "Пропустить дела",
+      "state": "default",
+      "size": 14
+    }
+  ]
+}

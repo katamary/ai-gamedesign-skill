@@ -1,0 +1,110 @@
+{
+  "width": 1108,
+  "height": 242,
+  "title": "Choosing the roll order",
+  "description": "Two small jobs are assigned. The player chooses which job to roll for first. After the first outcome, the second job still needs a roll.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 490,
+      "h": 202
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 36,
+      "text": "Jobs waiting for a roll",
+      "size": 18,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 82,
+      "text": "Small A",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 256,
+      "y": 70,
+      "w": 242,
+      "h": 35,
+      "label": "Choose to roll",
+      "state": "active",
+      "size": 15
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 143,
+      "text": "Small B",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 256,
+      "y": 131,
+      "w": 242,
+      "h": 35,
+      "label": "Choose to roll",
+      "state": "active",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 590,
+      "y": 20,
+      "w": 490,
+      "h": 202
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 36,
+      "text": "After rolling for Small A",
+      "size": 18,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 82,
+      "text": "Small A",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "badge",
+      "x": 818,
+      "y": 70,
+      "w": 242,
+      "h": 34,
+      "label": "Success: +5",
+      "state": "selected",
+      "size": 15
+    },
+    {
+      "type": "text",
+      "x": 608,
+      "y": 143,
+      "text": "Small B",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 818,
+      "y": 131,
+      "w": 242,
+      "h": 35,
+      "label": "Choose to roll",
+      "state": "active",
+      "size": 15
+    }
+  ]
+}

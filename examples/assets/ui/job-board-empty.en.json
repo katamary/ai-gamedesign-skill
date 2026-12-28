@@ -1,0 +1,85 @@
+{
+  "width": 1108,
+  "height": 220,
+  "title": "No available jobs",
+  "description": "With two crew members, the current catalog has no job that permits a choice of crew.",
+  "elements": [
+    {
+      "type": "text",
+      "x": 28,
+      "y": 15,
+      "text": "Job board",
+      "size": 23,
+      "bold": true
+    },
+    {
+      "type": "card",
+      "x": 28,
+      "y": 54,
+      "w": 252,
+      "h": 55,
+      "label": "Available: 2",
+      "detail": "Crew",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 296,
+      "y": 54,
+      "w": 252,
+      "h": 55,
+      "label": "Cash: 0",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 564,
+      "y": 54,
+      "w": 252,
+      "h": 55,
+      "label": "Upkeep: 5",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 832,
+      "y": 54,
+      "w": 248,
+      "h": 55,
+      "label": "Upgrade: 7",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 124,
+      "w": 1052,
+      "h": 74
+    },
+    {
+      "type": "text",
+      "x": 48,
+      "y": 147,
+      "text": "No available jobs",
+      "size": 18,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 818,
+      "y": 141,
+      "w": 242,
+      "h": 40,
+      "label": "Skip jobs",
+      "state": "active",
+      "size": 15
+    }
+  ]
+}

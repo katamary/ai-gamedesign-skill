@@ -9,7 +9,7 @@ This teaching example is based on an idea from Don Duality. The turn economy, jo
 ## System overview
 
 - **System / ID:** choosing and resolving jobs (DD).
-- **Document version:** 0.1.6.
+- **Document version:** 0.1.7.
 - **Last updated:** 2026-12-28.
 - **Author:** Sergey Himmelreich, Codex.
 - **Audience:** game design, development, QA.
@@ -236,11 +236,49 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | Roll result ([DD-R-05](#dd-r-05)) | Understand why the job succeeded or failed | Die face, success/failure, payout |
 | Settling up ([DD-R-05](#dd-r-05)) | Buy the upgrade or keep the money | Upgrade availability depends on cash remaining |
 
-### Interface sketch: assigning crew members
+### Choosing a job ([DD-US-01](#dd-us-01))
 
-![Crew assignment: the crew before and after replacing a member](assets/ui/crew-selection.en.svg)
+**Job board.** The player compares crew requirements, risks, possible payouts, restaurant upkeep, and upgrade costs.
 
-*DD-US-02, step 4 ([DD-R-02](#dd-r-02)).* Before confirming the plan, the player replaces a member: remove C from the job and assign D to the vacant slot. The game shows the updated crew and the member who is now free. Letters identify the crew members.
+![Board with two small jobs and one big job](assets/ui/job-board.en.svg)
+
+**Board with no available jobs.** If no offers pass the generator filter, the player can skip jobs.
+
+![Board with no available jobs](assets/ui/job-board-empty.en.svg)
+
+### Assigning crew members ([DD-US-02](#dd-us-02))
+
+**Selecting the crew.** The player selects three of four free crew members for the big job. The required and assigned numbers are visible.
+
+![Initial crew assignment state](assets/ui/crew-initial.en.svg)
+
+**Replacing a member.** The player removes C from the job and assigns D to the vacant slot. The game shows the updated crew and the member who is now free.
+
+![Crew before and after replacing a member](assets/ui/crew-selection.en.svg)
+
+**Invalid plan.** Attempting to take a big and a small job leaves one crew member missing. Plan confirmation is unavailable.
+
+![Incomplete crew and missing-member cue](assets/ui/crew-incomplete.en.svg)
+
+### Rolling the dice ([DD-US-03](#dd-us-03))
+
+**Choosing the order.** If two small jobs are assigned, the player chooses which job to roll for first. Once the first job is resolved, the second is still available for a roll.
+
+![Choosing the roll order for two small jobs](assets/ui/roll-order.en.svg)
+
+**Rolling the die.** The die is in the tray before the roll; an accepted gesture makes it move and prevents another roll. Canceling the gesture returns it to the initial position shown on the left.
+
+![Die before the roll and during the animation](assets/ui/dice-roll.en.svg)
+
+### Receiving the outcome and reward ([DD-US-04](#dd-us-04))
+
+**Job result.** For the big job, a roll of 10 succeeds and credits 17; a roll of 9 fails and pays zero.
+
+![Big job success and failure](assets/ui/job-result.en.svg)
+
+**Settlement and upgrade.** After deducting upkeep, the player sees cash and debt. The upgrade is available if at least 7 remains.
+
+![Settlement for income of 17, 10, and 0](assets/ui/turn-settlement.en.svg)
 
 ## 6. Acceptance criteria and linked tests
 
@@ -285,3 +323,4 @@ If no eligible combination remains, use the [fixed board](#dd-p-01) and omit car
 | 0.1.4 | 2026-12-28 | Split the end-to-end player flow into four separate scenarios: choosing a job, assigning crew, rolling the dice, receiving the outcome and reward. Updated acceptance criteria references; rules and balance unchanged. | Separate actions by player goal | [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04), [acceptance criteria](#dd-tests) |
 | 0.1.5 | 2026-12-28 | Added an SVG interface sketch for crew assignment and replacement. Rules, scenarios and math model retained. | Illustrate the crew's state before and after the action | [DD-US-02](#dd-us-02), section 5, [DD-R-02](#dd-r-02) |
 | 0.1.6 | 2026-12-28 | Refined the document and SVG layout. Rules, scenarios, settings and tests retained. | Improve specification readability | Section 5, change history |
+| 0.1.7 | 2026-12-28 | Added interface sketches for all four player scenarios and their meaningful states. | Make the game system easier to understand | Section 5, [DD-US-01](#dd-us-01)–[DD-US-04](#dd-us-04) |
