@@ -1,0 +1,176 @@
+{
+  "width": 1108,
+  "height": 430,
+  "title": "Job board with three available crew members",
+  "description": "Two small jobs on the same board; the big job is not offered.",
+  "elements": [
+    {
+      "type": "text",
+      "x": 28,
+      "y": 15,
+      "text": "Job board",
+      "size": 23,
+      "bold": true
+    },
+    {
+      "type": "card",
+      "x": 28,
+      "y": 54,
+      "w": 510,
+      "h": 60,
+      "label": "Available: 3",
+      "detail": "Crew",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "card",
+      "x": 558,
+      "y": 54,
+      "w": 522,
+      "h": 60,
+      "label": "Currency: 0",
+      "detail": "",
+      "state": "default",
+      "size": 16
+    },
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 148,
+      "text": "Small A",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 183,
+      "text": "Crew needed: 2",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 46,
+      "y": 212,
+      "x2": 354,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 225,
+      "text": "Failure: 1–4 (20%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 252,
+      "text": "Success: 5–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 282,
+      "text": "Payout on success: 5",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 46,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Choose",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 382,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 148,
+      "text": "Small B",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 183,
+      "text": "Crew needed: 2",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 400,
+      "y": 212,
+      "x2": 708,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 225,
+      "text": "Failure: 1–7 (35%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 252,
+      "text": "Success: 8–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 282,
+      "text": "Payout on success: 6",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 400,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Choose",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "button",
+      "x": 860,
+      "y": 386,
+      "w": 220,
+      "h": 32,
+      "label": "Skip jobs",
+      "state": "default",
+      "size": 14
+    }
+  ]
+}

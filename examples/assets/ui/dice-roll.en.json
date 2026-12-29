@@ -2,7 +2,7 @@
   "width": 1108,
   "height": 374,
   "title": "Rolling the die",
-  "description": "Before a roll the die is in the tray; after an accepted throw it is moving and repeat input is unavailable. A canceled gesture resets the die.",
+  "description": "Before the roll, the tray shows the gesture hint; an accepted roll moves the die and disables repeat input.",
   "elements": [
     {
       "type": "panel",
@@ -49,6 +49,14 @@
       "y": 156,
       "w": 454,
       "h": 105
+    },
+    {
+      "type": "text",
+      "x": 60,
+      "y": 167,
+      "text": "Pull the die back and release",
+      "size": 14,
+      "tone": "muted"
     },
     {
       "type": "card",

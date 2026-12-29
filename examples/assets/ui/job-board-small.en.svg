@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1108" height="430" viewBox="0 0 1108 430" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif"><title id="title">Job board with three available crew members</title><desc id="description">Two small jobs on the same board; the big job is not offered.</desc><defs><marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#607182"/></marker></defs><rect width="100%" height="100%" fill="#F5F7FA"/><text x="28" y="34.78" font-size="23" font-weight="700" fill="#172430" text-anchor="start"><tspan x="28" dy="0">Job board</tspan></text>
+<rect x="28" y="54" width="510" height="60" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.4"/><text x="283" y="77.635" font-size="16" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="283" dy="0">Available: 3</tspan></text><text x="283" y="99.055" font-size="13" font-weight="400" fill="#172430" text-anchor="middle"><tspan x="283" dy="0">Crew</tspan></text>
+<rect x="558" y="54" width="522" height="60" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.4"/><text x="819" y="87.76" font-size="16" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="819" dy="0">Currency: 0</tspan></text>
+<rect x="28" y="132" width="344" height="239" rx="12" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/>
+<text x="46" y="165.2" font-size="20" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Small A</tspan></text>
+<text x="46" y="196.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Crew needed: 2</tspan></text>
+<line x1="46" y1="212" x2="354" y2="212" stroke="#607182" stroke-width="1.2"/>
+<text x="46" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Failure: 1–4 (20%)</tspan></text>
+<text x="46" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Success: 5–20</tspan></text>
+<text x="46" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="46" dy="0">Payout on success: 5</tspan></text>
+<rect x="46" y="321" width="308" height="34" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="200" y="341.525" font-size="15" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="200" dy="0">Choose</tspan></text>
+<rect x="382" y="132" width="344" height="239" rx="12" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/>
+<text x="400" y="165.2" font-size="20" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Small B</tspan></text>
+<text x="400" y="196.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Crew needed: 2</tspan></text>
+<line x1="400" y1="212" x2="708" y2="212" stroke="#607182" stroke-width="1.2"/>
+<text x="400" y="237.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Failure: 1–7 (35%)</tspan></text>
+<text x="400" y="264.9" font-size="15" font-weight="400" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Success: 8–20</tspan></text>
+<text x="400" y="295.76" font-size="16" font-weight="700" fill="#172430" text-anchor="start"><tspan x="400" dy="0">Payout on success: 6</tspan></text>
+<rect x="400" y="321" width="308" height="34" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="554" y="341.525" font-size="15" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="554" dy="0">Choose</tspan></text>
+<rect x="860" y="386" width="220" height="32" rx="7" fill="#FFFFFF" stroke="#667085" stroke-width="1.5"/><text x="970" y="405.29" font-size="14" font-weight="700" fill="#172430" text-anchor="middle"><tspan x="970" dy="0">Skip jobs</tspan></text></svg>

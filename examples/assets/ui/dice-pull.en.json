@@ -1,0 +1,90 @@
+{
+  "width": 546,
+  "height": 347,
+  "title": "Pulling the die",
+  "description": "The die is pulled back; an arrow indicates the intended flight direction.",
+  "elements": [
+    {
+      "type": "panel",
+      "x": 28,
+      "y": 20,
+      "w": 490,
+      "h": 307
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 35,
+      "text": "Roll the die",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 72,
+      "text": "Big job",
+      "size": 17,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 102,
+      "text": "Failure: 1–10 (50%)  ·  Success: 11–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 46,
+      "y": 128,
+      "text": "Payout on success: 8",
+      "size": 15,
+      "bold": true
+    },
+    {
+      "type": "panel",
+      "x": 46,
+      "y": 156,
+      "w": 454,
+      "h": 105
+    },
+    {
+      "type": "text",
+      "x": 60,
+      "y": 167,
+      "text": "Pull the die back and release",
+      "size": 14,
+      "tone": "muted"
+    },
+    {
+      "type": "card",
+      "x": 135,
+      "y": 200,
+      "w": 80,
+      "h": 48,
+      "label": "d20",
+      "detail": "",
+      "state": "selected",
+      "size": 15
+    },
+    {
+      "type": "arrow",
+      "x": 222,
+      "y": 224,
+      "x2": 390,
+      "y2": 224
+    },
+    {
+      "type": "button",
+      "x": 46,
+      "y": 276,
+      "w": 454,
+      "h": 36,
+      "label": "Roll die",
+      "state": "active",
+      "size": 15
+    }
+  ]
+}
