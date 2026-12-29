@@ -41,6 +41,8 @@ A compact working spec for one feature, mechanic, or small system. Include only 
 
 ## 3. Rules and states
 
+**Split rules by completed actions or system operations.** One rule describes one self-contained action or event: trigger, conditions, outcome, and feedback when applicable. Give each rule a stable ID and descriptive heading. When one operation calls another, link to that rule instead of repeating its logic. For example, generating a board and restoring a saved board after a reload are separate rules; recovery refers to generation only when a new board must actually be created.
+
 Give frequently cited rules a stable ID-based anchor and a descriptive heading. State the trigger, conditions, outcome, and feedback that matters. A table row is enough for a rule that doesn't need a direct link. For other systems, point to the exact rule, setting, or section instead of copying it.
 
 | ID | Condition or event | Rule and state transition | Status / source |

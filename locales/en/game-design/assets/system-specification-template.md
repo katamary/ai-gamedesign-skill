@@ -67,6 +67,8 @@ Document approval doesn't establish implementation readiness or mean tests have 
 
 ## 4. Entities, states, and rules
 
+**Split rules by completed actions or system operations.** One rule describes one self-contained action or event: trigger, conditions, outcome, and feedback when applicable. Give each rule a stable ID and descriptive heading. When one operation calls another, link to that rule instead of repeating its logic. For example, generating a board and restoring a saved board after a reload are separate rules; recovery refers to generation only when a new board must actually be created.
+
 **Terms and entities:** [define the objects and conditions readers need to know].
 
 | Starting state | Event / action | Conditions | New state and result | Rule |
