@@ -1,14 +1,14 @@
 {
   "width": 1108,
   "height": 430,
-  "title": "Job board with three available crew members",
-  "description": "Two small jobs on the same board; the big job is not offered.",
+  "title": "Доска дел с нехваткой гангстеров",
+  "description": "Три предложения, доступных для выбора; на карточках с нехваткой указано недостающее число гангстеров.",
   "elements": [
     {
       "type": "text",
       "x": 28,
       "y": 15,
-      "text": "Job board",
+      "text": "Доска дел",
       "size": 23,
       "bold": true
     },
@@ -18,8 +18,8 @@
       "y": 54,
       "w": 510,
       "h": 60,
-      "label": "Available: 3",
-      "detail": "Crew",
+      "label": "Свободны: 2",
+      "detail": "Гангстеры",
       "state": "default",
       "size": 16
     },
@@ -29,7 +29,7 @@
       "y": 54,
       "w": 522,
       "h": 60,
-      "label": "Currency: 0",
+      "label": "Валюта: 0",
       "detail": "",
       "state": "default",
       "size": 16
@@ -45,7 +45,7 @@
       "type": "text",
       "x": 46,
       "y": 148,
-      "text": "Small A",
+      "text": "Малое А",
       "size": 20,
       "bold": true
     },
@@ -53,7 +53,7 @@
       "type": "text",
       "x": 46,
       "y": 183,
-      "text": "Crew needed: 2",
+      "text": "Гангстеров нужно: 2",
       "size": 16,
       "bold": true
     },
@@ -68,7 +68,7 @@
       "type": "text",
       "x": 46,
       "y": 225,
-      "text": "Failure: 1–4 (20%)",
+      "text": "Провал: 1–4 (20%)",
       "size": 15,
       "bold": false
     },
@@ -76,7 +76,7 @@
       "type": "text",
       "x": 46,
       "y": 252,
-      "text": "Success: 5–20",
+      "text": "Успех: 5–20",
       "size": 15,
       "bold": false
     },
@@ -84,7 +84,7 @@
       "type": "text",
       "x": 46,
       "y": 282,
-      "text": "Payout on success: 5",
+      "text": "Награда за успех: 5",
       "size": 16,
       "bold": true
     },
@@ -94,7 +94,7 @@
       "y": 321,
       "w": 308,
       "h": 34,
-      "label": "Choose",
+      "label": "Выбрать",
       "state": "default",
       "size": 15
     },
@@ -109,7 +109,7 @@
       "type": "text",
       "x": 400,
       "y": 148,
-      "text": "Small B",
+      "text": "Малое Б",
       "size": 20,
       "bold": true
     },
@@ -117,7 +117,7 @@
       "type": "text",
       "x": 400,
       "y": 183,
-      "text": "Crew needed: 2",
+      "text": "Гангстеров нужно: 2",
       "size": 16,
       "bold": true
     },
@@ -132,7 +132,7 @@
       "type": "text",
       "x": 400,
       "y": 225,
-      "text": "Failure: 1–7 (35%)",
+      "text": "Провал: 1–7 (35%)",
       "size": 15,
       "bold": false
     },
@@ -140,7 +140,7 @@
       "type": "text",
       "x": 400,
       "y": 252,
-      "text": "Success: 8–20",
+      "text": "Успех: 8–20",
       "size": 15,
       "bold": false
     },
@@ -148,7 +148,7 @@
       "type": "text",
       "x": 400,
       "y": 282,
-      "text": "Payout on success: 6",
+      "text": "Награда за успех: 6",
       "size": 16,
       "bold": true
     },
@@ -158,7 +158,81 @@
       "y": 321,
       "w": 308,
       "h": 34,
-      "label": "Choose",
+      "label": "Выбрать",
+      "state": "default",
+      "size": 15
+    },
+    {
+      "type": "panel",
+      "x": 736,
+      "y": 132,
+      "w": 344,
+      "h": 239
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 148,
+      "text": "Крупное",
+      "size": 20,
+      "bold": true
+    },
+    {
+      "type": "badge",
+      "x": 893,
+      "y": 145,
+      "w": 169,
+      "h": 29,
+      "label": "Не хватает: 1",
+      "state": "warning",
+      "size": 13
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 183,
+      "text": "Гангстеров нужно: 3",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "divider",
+      "x": 754,
+      "y": 212,
+      "x2": 1062,
+      "y2": 212
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 225,
+      "text": "Провал: 1–10 (50%)",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 252,
+      "text": "Успех: 11–20",
+      "size": 15,
+      "bold": false
+    },
+    {
+      "type": "text",
+      "x": 754,
+      "y": 282,
+      "text": "Награда за успех: 8",
+      "size": 16,
+      "bold": true
+    },
+    {
+      "type": "button",
+      "x": 754,
+      "y": 321,
+      "w": 308,
+      "h": 34,
+      "label": "Выбрать",
       "state": "default",
       "size": 15
     },
@@ -168,7 +242,7 @@
       "y": 386,
       "w": 220,
       "h": 32,
-      "label": "Skip jobs",
+      "label": "Пропустить дела",
       "state": "default",
       "size": 14
     }
