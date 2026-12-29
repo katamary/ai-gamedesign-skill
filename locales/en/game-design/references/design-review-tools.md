@@ -12,6 +12,20 @@
 
 **Bridge counterexample.** The design is meant to make the player budget crossings for the return trip. If the shortest route from the start to the key and back always takes exactly two crossings and there's no other reason to use the bridge, the player benefits from going straight without planning. The bridge itself works. First change the map or the order of objectives so the player must decide whether to cross now or save the crossing for later. Then walk through the original direct route again.
 
+### Gameplay situation distribution check
+
+For a mechanic involving randomness, check both the validity of individual outcomes and the distribution of situations that matter to the player.
+
+- Identify which situations matter to the design, which must be guaranteed, which are allowed, and which are excluded. State the game state and the decisions available to the player.
+- For a finite outcome space, enumerate it if practical; otherwise use a representative sample. Account for actual weights and selection constraints rather than assuming a uniform distribution. Calculate each situation's frequency and report the sample size or number of possible outcomes. Recalculate the distribution when the starting state changes.
+- Compare the frequencies with the intended experience: how often players face different decisions, have no meaningful choice, or see a new opportunity. Distinguish randomness that sets up the decision from randomness that resolves the chosen action. Calculation establishes properties of the rules, not player reactions.
+
+**Example.** If the board always contains at least one feasible job for a given crew size, that doesn't guarantee a choice between feasible jobs. Calculate how often the board offers one, two, or three feasible jobs and how often players see opportunities they could unlock by expanding the crew. Test whether players understand and value those opportunities separately.
+
+### Testing perceived control over randomness
+
+If the design calls for players to feel involved in a random outcome, compare automatic resolution with resolution triggered by the player's own action (such as rolling a die). Keep the odds, reward rules, and feedback comparable. Separately assess what players believe they control, whether they trust the result, and whether they feel personally involved. If players wrongly expect roll strength to affect the odds, examine how the action is presented. Don't secretly change the odds to create a sense of control, or add a mandatory action that only creates busywork. Don't claim that perceived control improved without testing with players.
+
 ## Hypothesis test card
 
 - **Question and observation:** What's unknown, what have you seen, and in what context? If nothing has been measured, don't make up numbers.
