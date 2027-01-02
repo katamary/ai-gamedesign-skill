@@ -4,6 +4,10 @@
 
 `$game-design` helps you frame game design problems, explore gameplay ideas, design and review mechanics, and write testable specifications. Bring a rule, a gameplay scenario, or an observation. Codex will help you trace what players do, how the game responds, and what to test or change first.
 
+## Ferrets on Game Design
+
+[**17 principles illustrated with two-panel comics**](PRINCIPLES.en.md) — practical design guidance shown through gameplay situations.
+
 ## What you can ask for
 
 | Task | What you'll get |
@@ -42,6 +46,7 @@ A walkthrough can expose contradictions and missing cases. To find out whether p
 
 ## References
 
+- [Illustrated game design principles](PRINCIPLES.en.md)
 - [Design principles and work modes](locales/en/game-design/SKILL.md)
 - [Ideation techniques](locales/en/game-design/references/ideation-methods.md)
 - [Mechanic walkthrough and hypothesis test card](locales/en/game-design/references/design-review-tools.md)

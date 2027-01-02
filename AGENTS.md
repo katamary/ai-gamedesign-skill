@@ -12,3 +12,11 @@ Every change or addition requested in Russian also requires an English update in
 ## Правило синхронного перевода
 
 Любое изменение или дополнение к навыку, запрошенное на русском, вносится также в английскую версию в рамках той же правки. Обновляйте затронутые инструкции, справочники, шаблоны, примеры и README вместе. Перед публикацией проверяйте, что смысл, правила, числа, результаты примеров, критерии приёмки и ссылки согласованы в обеих версиях.
+
+## Adding a new game design principle
+
+Agree on the wording with the author; propose exactly three two-panel comic storylines and wait for the author to select one before generating the comic. Use the established Ferrets on Game Design characters and minimalist visual style. Publish new principles only after approval, with the corresponding comic and matching Russian/English wording in both skill editions and [PRINCIPLES.md](PRINCIPLES.md) / [PRINCIPLES.en.md](PRINCIPLES.en.md). Reuse the approved artwork in both editions, translating its meaning and dialogue in the English caption if the text is Russian.
+
+## Добавление нового принципа гейм-дизайна
+
+Согласуйте формулировку с автором. Предложите ровно три сюжета двухкадрового комикса и дождитесь выбора автора перед созданием иллюстрации. Сохраняйте персонажей и минималистичный стиль серии «Хорьки о гейм-дизайне». После утверждения обновите обе версии навыка, [русскую](PRINCIPLES.md) и [английскую](PRINCIPLES.en.md) страницы принципов и добавьте комикс. Используйте согласованную иллюстрацию в обеих версиях, при русском тексте на картинке переводите её смысл и реплики в английской подписи.
